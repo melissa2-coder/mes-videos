@@ -1,4 +1,4 @@
-# 438 jours en mer — L'histoire vraie de Salvador Alvarenga (style « Franchement c'est ça »)
+# 438 jours en mer — L'histoire vraie de Salvador Alvarenga
 
 **Format** : horizontal 1280×720, 5 min 02, 25 fps, voix-off TTS française (fr-FR-HenriNeural),
 14 illustrations stickman générées par IA (effet Ken Burns), sous-titres incrustés,

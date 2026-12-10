@@ -87,7 +87,7 @@ for sid in ORDER:
 print("scene durations:", {k: round(v, 2) for k, v in durs.items()})
 
 # 2. title + outro cards
-card_png("title.png", [("438 JOURS EN MER", 84), ("L'histoire vraie de Salvador Alvarenga", 40), ("Franchement c'est ça", 30)])
+card_png("title.png", [("438 JOURS EN MER", 84), ("L'histoire vraie de Salvador Alvarenga", 40)])
 card_png("outro.png", [("Abonne-toi.", 64), ("Enfin… fais ce que tu veux.", 36)], bold_first=False)
 
 TITLE_D, OUTRO_D, SOURCES_D = 6.0, 4.0, 8.0
