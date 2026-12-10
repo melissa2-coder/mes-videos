@@ -1,0 +1,9 @@
+438 jours en mer — crédits
+
+Voix-off : synthèse vocale Microsoft Edge TTS (fr-FR-HenriNeural)
+Images : générées par IA (Black Forest API)
+Ambiance sonore : générée procéduralement (bruit brownien filtré, sans licence tierce)
+Montage : ffmpeg (pipeline build.py)
+
+Histoire : Salvador Alvarenga, dérive du 17 novembre 2012 au 30 janvier 2014.
+Référence : « 438 Days » de Jonathan Franklin.
