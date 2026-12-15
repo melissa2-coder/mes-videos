@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,38,&H00151515,&H00151515,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,60,60,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.50,0:00:12.88,Sub,,0,0,0,,En 1959, BMW est à quelques semaines de mourir. Les banques refusent de prêter, les
+Dialogue: 0,0:00:12.88,0:00:18.59,Sub,,0,0,0,,usines tournent à vide, et Mercedes se prépare à racheter la marque… pour ses usines. Un
+Dialogue: 0,0:00:18.59,0:00:24.10,Sub,,0,0,0,,plan de sauvetage improbable, une assemblée électrique, et une voiture en forme d'œuf
+Dialogue: 0,0:00:24.10,0:00:29.68,Sub,,0,0,0,,plus tard : BMW vaut aujourd'hui plus de cinquante milliards d'euros. Voici comment la
+Dialogue: 0,0:00:29.68,0:00:33.64,Sub,,0,0,0,,marque a failli disparaître. Et comment elle s'en est sortie.
+Dialogue: 0,0:00:34.94,0:00:41.34,Sub,,0,0,0,,Tout commence en 1916, à Munich. BMW, c'est alors Bayerische Motoren Werke : des moteurs
+Dialogue: 0,0:00:41.34,0:00:47.67,Sub,,0,0,0,,d'avions. Et pas n'importe lesquels. L'avion du Baron Rouge, l'as des as de la Première
+Dialogue: 0,0:00:47.67,0:00:53.85,Sub,,0,0,0,,Guerre mondiale, était motorisé par BMW. La marque naît littéralement dans la guerre.
+Dialogue: 0,0:00:55.15,0:01:01.60,Sub,,0,0,0,,Problème : en 1918, l'Allemagne perd. Et le traité de Versailles interdit aux Allemands
+Dialogue: 0,0:01:01.60,0:01:07.83,Sub,,0,0,0,,de fabriquer des avions. Panique. BMW bricole : des freins de trains, des moteurs de
+Dialogue: 0,0:01:07.83,0:01:14.29,Sub,,0,0,0,,moto, puis des motos complètes. Au passage, le fameux logo bleu et blanc ? Ce n'est pas
+Dialogue: 0,0:01:14.29,0:01:20.82,Sub,,0,0,0,,une hélice. C'est le drapeau de la Bavière. Le mythe de l'hélice a été inventé de toutes
+Dialogue: 0,0:01:20.82,0:01:26.83,Sub,,0,0,0,,pièces par une publicité en 1929. Et il fonctionne toujours, un siècle plus tard.
+Dialogue: 0,0:01:28.13,0:01:34.38,Sub,,0,0,0,,Dans les années trente, BMW se relance avec des voitures de sport. La 328 écrase les
+Dialogue: 0,0:01:34.38,0:01:40.92,Sub,,0,0,0,,courses et devient une légende. Tout sourit. Et c'est exactement là que tout s'effondre.
+Dialogue: 0,0:01:42.22,0:01:47.39,Sub,,0,0,0,,Seconde Guerre mondiale : les usines produisent pour l'armée, sont bombardées, puis
+Dialogue: 0,0:01:47.39,0:01:52.38,Sub,,0,0,0,,confisquées. Pire : l'usine d'Eisenach se retrouve derrière le rideau de fer, et
+Dialogue: 0,0:01:52.38,0:01:57.62,Sub,,0,0,0,,continue de fabriquer des voitures… sans BMW, sous un autre nom. La marque doit tout
+Dialogue: 0,0:01:57.62,0:02:00.80,Sub,,0,0,0,,recommencer, de zéro, dans une Allemagne en ruines.
+Dialogue: 0,0:02:02.10,0:02:07.85,Sub,,0,0,0,,Années cinquante : BMW sort des limousines de luxe magnifiques… que personne ne peut
+Dialogue: 0,0:02:07.85,0:02:13.88,Sub,,0,0,0,,s'offrir. L'Allemagne veut des voitures pas chères, BMW vend du prestige. Résultat : les
+Dialogue: 0,0:02:13.88,0:02:16.76,Sub,,0,0,0,,ventes s'effondrent, les dettes explosent.
+Dialogue: 0,0:02:18.06,0:02:23.94,Sub,,0,0,0,,Le salut vient d'Italie : une mini-voiture bizarre, l'Isetta. Une porte à l'avant, un
+Dialogue: 0,0:02:23.94,0:02:29.89,Sub,,0,0,0,,moteur de moto, la taille d'un réfrigérateur. BMW la fabrique sous licence, et l'œuf à
+Dialogue: 0,0:02:29.89,0:02:35.83,Sub,,0,0,0,,roulettes devient un hit : plus de 160 000 exemplaires vendus. La marque respire. Mais
+Dialogue: 0,0:02:35.83,0:02:38.46,Sub,,0,0,0,,c'est un pansement sur une hémorragie.
+Dialogue: 0,0:02:39.76,0:02:46.56,Sub,,0,0,0,,Décembre 1959 : l'assemblée générale vote la fusion avec Daimler-Benz. Traduction : BMW
+Dialogue: 0,0:02:46.56,0:02:53.20,Sub,,0,0,0,,disparaît. Et là, un actionnaire, Herbert Quandt, refuse. Il met plus d'argent sur la
+Dialogue: 0,0:02:53.20,0:03:00.08,Sub,,0,0,0,,table, double la mise, et sauve la marque à quelques voix près. Sans lui, vous rouleriez
+Dialogue: 0,0:03:00.08,0:03:01.41,Sub,,0,0,0,,tous en Mercedes.
+Dialogue: 0,0:03:02.71,0:03:09.15,Sub,,0,0,0,,1961 : la revanche. La BMW 1500, dite « Nouvelle Classe » : la bonne voiture, au bon
+Dialogue: 0,0:03:09.15,0:03:15.59,Sub,,0,0,0,,moment, au bon prix. Suivie par la 2002, la compacte sportive qui invente un segment
+Dialogue: 0,0:03:15.59,0:03:22.11,Sub,,0,0,0,,entier. BMW n'est plus une survivante : c'est une marque qui gagne des courses et des
+Dialogue: 0,0:03:22.11,0:03:22.72,Sub,,0,0,0,,clients.
+Dialogue: 0,0:03:24.02,0:03:29.95,Sub,,0,0,0,,Puis BMW comprend quelque chose que les autres n'avaient pas saisi : on n'achète pas une
+Dialogue: 0,0:03:29.95,0:03:35.87,Sub,,0,0,0,,voiture, on achète une sensation. « Plaisir de conduire » devient la signature mondiale.
+Dialogue: 0,0:03:35.87,0:03:41.39,Sub,,0,0,0,,En 1972, la division M est créée, et la M3 deviendra la sportive la plus vendue de
+Dialogue: 0,0:03:41.39,0:03:43.34,Sub,,0,0,0,,l'histoire. Le tour est joué.
+Dialogue: 0,0:03:44.64,0:03:51.33,Sub,,0,0,0,,Ensuite, la marque avale le monde. Elle rachète Mini en 1994, et après un passage à vide
+Dialogue: 0,0:03:51.33,0:03:57.87,Sub,,0,0,0,,coûteux, garde le joyau et revend le reste. En 1998, bataille féroce contre Volkswagen
+Dialogue: 0,0:03:57.87,0:04:04.56,Sub,,0,0,0,,pour Rolls-Royce : Volkswagen repart avec l'usine et Bentley… et BMW repart avec le nom.
+Dialogue: 0,0:04:04.56,0:04:05.93,Sub,,0,0,0,,L'ironie parfaite.
+Dialogue: 0,0:04:07.23,0:04:11.67,Sub,,0,0,0,,Aujourd'hui : plus de trente usines, des millions de voitures par an, une valeur de plus
+Dialogue: 0,0:04:11.67,0:04:16.05,Sub,,0,0,0,,de cinquante milliards d'euros, et une transition électrique lancée avec la série i. La
+Dialogue: 0,0:04:16.05,0:04:20.33,Sub,,0,0,0,,marque aux quadrants bleus et blancs est passée de moteurs d'avions interdits à l'une
+Dialogue: 0,0:04:20.33,0:04:22.50,Sub,,0,0,0,,des marques les plus connues de la planète.
+Dialogue: 0,0:04:23.80,0:04:29.83,Sub,,0,0,0,,Et le meilleur ? Le logo, celui que tout le monde croit être une hélice d'avion, n'en a
+Dialogue: 0,0:04:29.83,0:04:35.17,Sub,,0,0,0,,jamais été une. Un siècle de légende, construit sur une publicité mensongère.
+Dialogue: 0,0:04:36.47,0:04:43.25,Sub,,0,0,0,,De 1916 à aujourd'hui : deux guerres, deux interdictions, une quasi-faillite, et un œuf
+Dialogue: 0,0:04:43.25,0:04:47.30,Sub,,0,0,0,,à roulettes. Abonne-toi. Enfin… fais ce que tu veux.
