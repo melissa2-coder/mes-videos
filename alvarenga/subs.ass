@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,38,&H00151515,&H00151515,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,60,60,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.40,0:00:14.31,Sub,,0,0,0,,En novembre 2012, un homme part pêcher des requins pour un week-end. Il rentre chez lui…
+Dialogue: 0,0:00:14.31,0:00:21.86,Sub,,0,0,0,,438 jours plus tard. À la rame. Enfin, sans rame. Sans moteur. Sans nourriture. Sans
+Dialogue: 0,0:00:21.86,0:00:29.68,Sub,,0,0,0,,rien. Et pourtant, il est vivant. Voilà l'histoire de Salvador Alvarenga. Accroche-toi.
+Dialogue: 0,0:00:30.63,0:00:36.34,Sub,,0,0,0,,Salvador, c'est un pêcheur salvadorien installé au Mexique. Trente-six ans, costaud,
+Dialogue: 0,0:00:36.34,0:00:41.77,Sub,,0,0,0,,avec une chance de survie en mer largement supérieure à la moyenne. Parce que ce
+Dialogue: 0,0:00:41.77,0:00:47.75,Sub,,0,0,0,,gars-là… ne sait même pas nager. Oui. Le gars qui va survivre plus d'un an en pleine mer
+Dialogue: 0,0:00:47.75,0:00:51.01,Sub,,0,0,0,,ne sait pas nager. Retiens ça, ça va être drôle.
+Dialogue: 0,0:00:51.96,0:00:58.12,Sub,,0,0,0,,Le 17 novembre 2012, il embarque avec un apprenti, Ezequiel, sur un bateau de sept
+Dialogue: 0,0:00:58.12,0:01:04.29,Sub,,0,0,0,,mètres. Le plan : sortir deux jours, pêcher des requins, rentrer, toucher le cash.
+Dialogue: 0,0:01:04.29,0:01:04.82,Sub,,0,0,0,,Simple.
+Dialogue: 0,0:01:05.77,0:01:12.10,Sub,,0,0,0,,Sauf que la météo avait d'autres projets. Une tempête s'annonce. Le patron dit :
+Dialogue: 0,0:01:12.10,0:01:18.75,Sub,,0,0,0,,allez-y, ça va tenir. Spoiler : ça n'a pas tenu. En pleine nuit, le moteur meurt. La
+Dialogue: 0,0:01:18.75,0:01:23.27,Sub,,0,0,0,,radio aussi. Et la tempête les pousse carrément au large.
+Dialogue: 0,0:01:24.22,0:01:30.14,Sub,,0,0,0,,Ils appellent au secours. Sauf que le gars du ranch qui les avait vus partir… a oublié
+Dialogue: 0,0:01:30.14,0:01:34.90,Sub,,0,0,0,,de prévenir les secours. Bravo. Encore un qui méritait une promotion.
+Dialogue: 0,0:01:35.85,0:01:41.09,Sub,,0,0,0,,Pendant trois jours, ils dérivent. Ils mangent des poissons volants qui atterrissent
+Dialogue: 0,0:01:41.09,0:01:46.46,Sub,,0,0,0,,dans le bateau. Oui, le buffet vient à eux, c'est le seul point positif de l'histoire.
+Dialogue: 0,0:01:46.46,0:01:50.08,Sub,,0,0,0,,Puis un oiseau s'écrase sur le pont. Ils le mangent aussi.
+Dialogue: 0,0:01:51.03,0:01:56.57,Sub,,0,0,0,,Mais Ezequiel, le jeune apprenti, refuse de boire l'eau de pluie, refuse de manger le
+Dialogue: 0,0:01:56.57,0:02:02.12,Sub,,0,0,0,,poisson cru. Son corps lâche. Quatre jours plus tard, il meurt. Salvador est seul, en
+Dialogue: 0,0:02:02.12,0:02:07.73,Sub,,0,0,0,,pleine mer, avec un mort pour seul passager. Et là, il fait un truc qu'on ne peut même
+Dialogue: 0,0:02:07.73,0:02:13.48,Sub,,0,0,0,,pas juger : il parle au corps d'Ezequiel pendant des heures, pour ne pas perdre la tête.
+Dialogue: 0,0:02:13.48,0:02:19.09,Sub,,0,0,0,,Puis un matin… le corps a disparu. On ne sait pas ce qui s'est passé cette nuit-là. Et
+Dialogue: 0,0:02:19.09,0:02:21.44,Sub,,0,0,0,,honnêtement ? On ne veut pas savoir.
+Dialogue: 0,0:02:22.39,0:02:27.87,Sub,,0,0,0,,À partir de là, Salvador décide de survivre. Pas de négocier. Survivre. Son quotidien
+Dialogue: 0,0:02:27.87,0:02:32.97,Sub,,0,0,0,,pendant plus d'un an : attraper des poissons volants à la main. Oui, à la main.
+Dialogue: 0,0:02:32.97,0:02:38.51,Sub,,0,0,0,,Fabriquer des hameçons avec des déchets métalliques trouvés dans l'océan. Parce que la
+Dialogue: 0,0:02:38.51,0:02:43.67,Sub,,0,0,0,,mer est tellement polluée que même les détritus deviennent des outils de survie.
+Dialogue: 0,0:02:44.62,0:02:50.54,Sub,,0,0,0,,Pour boire ? De l'eau de pluie, collectée dans un conteneur. Et quand il n'y a pas de
+Dialogue: 0,0:02:50.54,0:02:56.53,Sub,,0,0,0,,pluie pendant des semaines ? Il boit son urine. On avait dit qu'on voulait pas savoir.
+Dialogue: 0,0:02:56.53,0:02:57.99,Sub,,0,0,0,,On savait quand même.
+Dialogue: 0,0:02:58.94,0:03:04.47,Sub,,0,0,0,,Les mois passent. Sa peau se décolle, ses ongles poussent dans ses chairs, il maigrit de
+Dialogue: 0,0:03:04.47,0:03:10.00,Sub,,0,0,0,,presque trente kilos. Il voit des cargos passer au loin. Il crie. Il agite les bras. Ils
+Dialogue: 0,0:03:10.00,0:03:15.47,Sub,,0,0,0,,ne le voient pas. Tu survis quatre cents jours en mangeant des oiseaux crus, et le seul
+Dialogue: 0,0:03:15.47,0:03:18.36,Sub,,0,0,0,,humain que tu croises te prend pour un rocher.
+Dialogue: 0,0:03:19.31,0:03:24.91,Sub,,0,0,0,,À un moment, il pense même au suicide. Mais il se dit qu'il ne peut pas le faire sans
+Dialogue: 0,0:03:24.91,0:03:30.57,Sub,,0,0,0,,l'accord de sa mère. Alors il décide de demander à sa fille de quatorze ans. Qui vit à
+Dialogue: 0,0:03:30.57,0:03:36.37,Sub,,0,0,0,,plusieurs milliers de kilomètres. Et qui, donc, ne peut pas lui répondre. C'est absurde.
+Dialogue: 0,0:03:36.37,0:03:39.40,Sub,,0,0,0,,Et pourtant, c'est ce qui l'a maintenu en vie.
+Dialogue: 0,0:03:40.35,0:03:46.36,Sub,,0,0,0,,Finalement, après 438 jours, un point noir apparaît à l'horizon. Une île. Une vraie. Le
+Dialogue: 0,0:03:46.36,0:03:51.75,Sub,,0,0,0,,30 janvier 2014, son bateau s'échoue sur un récif. Deux habitants le trouvent,
+Dialogue: 0,0:03:51.75,0:03:57.21,Sub,,0,0,0,,squelettique, la barbe jusqu'aux genoux. Ils pensent d'abord à un fou. Puis ils
+Dialogue: 0,0:03:57.21,0:04:03.15,Sub,,0,0,0,,comprennent. Le gars qui ne savait pas nager vient de survivre quatorze mois en pleine
+Dialogue: 0,0:04:03.15,0:04:09.10,Sub,,0,0,0,,mer. Près de neuf mille kilomètres à la dérive. C'est le record mondial. Un record que
+Dialogue: 0,0:04:09.10,0:04:11.93,Sub,,0,0,0,,personne ne veut battre, on est d'accord.
+Dialogue: 0,0:04:12.88,0:04:19.33,Sub,,0,0,0,,La suite ? Presque plus ironique. On l'accuse d'abord d'être un espion cubain. Puis
+Dialogue: 0,0:04:19.33,0:04:26.16,Sub,,0,0,0,,d'avoir tué son coéquipier. Les analyses confirment finalement son histoire. Il retrouve
+Dialogue: 0,0:04:26.16,0:04:32.92,Sub,,0,0,0,,sa fille, écrit un livre… et retourne pêcher. En mer. Respect. Ou folie pure. Les deux.
+Dialogue: 0,0:04:33.87,0:04:40.40,Sub,,0,0,0,,Quatre cent trente-huit jours. Sans équipement. Sans plan. Sans savoir nager. Et tout
+Dialogue: 0,0:04:40.40,0:04:46.40,Sub,,0,0,0,,ça, pour un gars qui voulait juste pêcher un requin et rentrer avant dimanche.
+Dialogue: 0,0:04:46.40,0:04:49.40,Sub,,0,0,0,,Abonne-toi. Enfin… fais ce que tu veux.
