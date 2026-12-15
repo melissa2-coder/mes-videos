@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,38,&H00151515,&H00151515,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,60,60,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.50,0:00:13.22,Sub,,0,0,0,,En 1963, Henry Ford II veut acheter Ferrari. Les négociations avancent, le contrat est
+Dialogue: 0,0:00:13.22,0:00:18.68,Sub,,0,0,0,,prêt, les cash florissants. Et Enzo Ferrari dit non. À la dernière minute, avec la
+Dialogue: 0,0:00:18.68,0:00:24.27,Sub,,0,0,0,,classe d'un camion. Vexé au plus haut point, Ford prend une décision de milliardaire
+Dialogue: 0,0:00:24.27,0:00:29.99,Sub,,0,0,0,,blessé : il va battre Ferrari là où ça fait le plus mal. Aux 24 Heures du Mans. Ce qui
+Dialogue: 0,0:00:29.99,0:00:34.64,Sub,,0,0,0,,suit est l'une des guerres les plus folles de l'histoire industrielle.
+Dialogue: 0,0:00:35.94,0:00:41.20,Sub,,0,0,0,,Le contexte. Ferrari, c'est un petit constructeur italien qui domine la course
+Dialogue: 0,0:00:41.20,0:00:47.12,Sub,,0,0,0,,automobile mondiale. Les 24 Heures du Mans ? Il les gagne six fois de suite. Enzo est un
+Dialogue: 0,0:00:47.12,0:00:52.84,Sub,,0,0,0,,tyran génial : il vend des voitures de route aux riches pour financer ses voitures de
+Dialogue: 0,0:00:52.84,0:00:58.70,Sub,,0,0,0,,course. Tout l'argent part dans les moteurs. Les clients attendent des mois. Ils paient
+Dialogue: 0,0:00:58.70,0:00:59.44,Sub,,0,0,0,,quand même.
+Dialogue: 0,0:01:00.74,0:01:06.64,Sub,,0,0,0,,En face, Ford, c'est le géant américain. Des millions de voitures vendues, mais une
+Dialogue: 0,0:01:06.64,0:01:12.75,Sub,,0,0,0,,image qui vieillit mal : pour les jeunes, Ford, c'est la marque de papa. Un cadre, Lee
+Dialogue: 0,0:01:12.75,0:01:18.94,Sub,,0,0,0,,Iacocca, a l'idée du siècle : racheter Ferrari, récupérer le sel, la gloire, la course.
+Dialogue: 0,0:01:18.94,0:01:24.63,Sub,,0,0,0,,Henry Ford II rencontre Enzo. L'accord est proche : environ dix-huit millions de
+Dialogue: 0,0:01:24.63,0:01:28.89,Sub,,0,0,0,,dollars. De quoi faire de Ferrari la filiale course de Ford.
+Dialogue: 0,0:01:30.19,0:01:36.35,Sub,,0,0,0,,Et puis, au dernier moment, Enzo refuse. Officiellement parce que Ford veut contrôler sa
+Dialogue: 0,0:01:36.35,0:01:42.24,Sub,,0,0,0,,compétition. Officieusement, avec une pique bien sentie sur les voitures de fermiers
+Dialogue: 0,0:01:42.24,0:01:48.12,Sub,,0,0,0,,américains. Il signera finalement avec Fiat quelques années plus tard. Mais en 1963,
+Dialogue: 0,0:01:48.12,0:01:54.28,Sub,,0,0,0,,l'humiliation est publique. À Dearborn, Henry Ford II enrage. Et lance une mission à ses
+Dialogue: 0,0:01:54.28,0:01:56.66,Sub,,0,0,0,,équipes : écrasez Ferrari au Mans.
+Dialogue: 0,0:01:57.96,0:02:05.19,Sub,,0,0,0,,Ford crée une division course et dépense sans compter. Objectif : une voiture de course
+Dialogue: 0,0:02:05.19,0:02:11.83,Sub,,0,0,0,,construite en un an. Le GT40. Résultat 1964 : échec cuisant, toutes les voitures
+Dialogue: 0,0:02:11.83,0:02:18.80,Sub,,0,0,0,,abandonnent. Résultat 1965 : échec encore. La presse se moque, Ferrari souffle. Deux
+Dialogue: 0,0:02:18.80,0:02:23.45,Sub,,0,0,0,,saisons, des dizaines de millions brûlés, zéro victoire.
+Dialogue: 0,0:02:24.75,0:02:30.59,Sub,,0,0,0,,Alors Ford appelle Carroll Shelby, le Texan qui a déjà battu Ferrari avec des voitures
+Dialogue: 0,0:02:30.59,0:02:36.29,Sub,,0,0,0,,signées de son nom. Character fort, gueule de bois légendaire, aversion particulière
+Dialogue: 0,0:02:36.29,0:02:41.99,Sub,,0,0,0,,pour Enzo. Shelby reprend le programme, vire ce qui traîne, et transforme le GT40 en
+Dialogue: 0,0:02:41.99,0:02:47.90,Sub,,0,0,0,,arme : moteur V8 de sept litres, freins refroidis, équipe militaire. L'Amérique attaque
+Dialogue: 0,0:02:47.90,0:02:48.44,Sub,,0,0,0,,en 1966.
+Dialogue: 0,0:02:49.74,0:02:55.44,Sub,,0,0,0,,Le Mans, juin 1966. Sous la pluie, les GT40 dominent, les Ferrari cassent. En fin de
+Dialogue: 0,0:02:55.44,0:03:00.87,Sub,,0,0,0,,course, Ford a trois voitures aux trois premières places. Le directeur de course
+Dialogue: 0,0:03:00.87,0:03:06.78,Sub,,0,0,0,,organise une arrivée en photo : les trois Ford franchissent la ligne main dans la main.
+Dialogue: 0,0:03:06.78,0:03:12.55,Sub,,0,0,0,,Mais derrière la mise en scène, la victoire est donnée à la voiture du deuxième rang.
+Dialogue: 0,0:03:12.55,0:03:17.92,Sub,,0,0,0,,Ken Miles, celui qui a mené toute la course, se fait voler son triomphe par des
+Dialogue: 0,0:03:17.92,0:03:23.48,Sub,,0,0,0,,managers. Il mourra en course quelques mois plus tard. La victoire a un goût amer.
+Dialogue: 0,0:03:24.78,0:03:31.88,Sub,,0,0,0,,Ford enchaîne : 1967, victoire. 1968, victoire. 1969, quatrième victoire consécutive.
+Dialogue: 0,0:03:31.88,0:03:38.89,Sub,,0,0,0,,Quatre fois de suite, le constructeur de Dearborn bat le maître de Maranello sur son
+Dialogue: 0,0:03:38.89,0:03:46.14,Sub,,0,0,0,,propre terrain. Ferrari, dégoûté, boude le Mans. L'humiliation est totale, et le slogan
+Dialogue: 0,0:03:46.14,0:03:51.57,Sub,,0,0,0,,de Ford, « total performance », devient une légende du marketing.
+Dialogue: 0,0:03:52.87,0:03:58.44,Sub,,0,0,0,,Et l'ironie de l'histoire ? Ford arrête tout en 1969, mission accomplie. Le GT40, né de
+Dialogue: 0,0:03:58.44,0:04:04.07,Sub,,0,0,0,,la rage d'un patron vexé, devient un mythe absolu : les exemplaires d'origine se vendent
+Dialogue: 0,0:04:04.07,0:04:09.58,Sub,,0,0,0,,aujourd'hui à plus de dix millions de dollars pièce, et Hollywood racontera l'histoire
+Dialogue: 0,0:04:09.58,0:04:13.29,Sub,,0,0,0,,au cinéma en 2019, avec Matt Damon dans le rôle de Shelby.
+Dialogue: 0,0:04:14.59,0:04:20.52,Sub,,0,0,0,,De son côté, Enzo Ferrari digère, signe avec Fiat en 1969 — Fiat prend la moitié, lui
+Dialogue: 0,0:04:20.52,0:04:26.52,Sub,,0,0,0,,garde le contrôle de la course — et continue de gagner partout ailleurs. La Formule 1,
+Dialogue: 0,0:04:26.52,0:04:32.66,Sub,,0,0,0,,les titres, les légendes. Le vieux lion n'a jamais reconnu sa défaite au Mans. Il n'en a
+Dialogue: 0,0:04:32.66,0:04:34.20,Sub,,0,0,0,,jamais parlé, en fait.
+Dialogue: 0,0:04:35.50,0:04:40.63,Sub,,0,0,0,,La suite est connue : Ford redevient désirable, la Mustang cartonne, et Ferrari devient
+Dialogue: 0,0:04:40.63,0:04:45.76,Sub,,0,0,0,,l'une des marques les plus valorisées de la planète quand elle entre en bourse en 2015,
+Dialogue: 0,0:04:45.76,0:04:50.89,Sub,,0,0,0,,à une valorisation supérieure à celle de Ford. Relisez la phrase : Ferrari, qui produit
+Dialogue: 0,0:04:50.89,0:04:54.48,Sub,,0,0,0,,une fraction des voitures de Ford, valait plus cher que Ford.
+Dialogue: 0,0:04:55.78,0:05:02.05,Sub,,0,0,0,,Alors qui a gagné ? Ford a eu ses quatre victoires, son film, son mythe. Enzo a gardé
+Dialogue: 0,0:05:02.05,0:05:08.40,Sub,,0,0,0,,son indépendance, son nom sur les voitures, et la postérité. Réponse honnête : tout le
+Dialogue: 0,0:05:08.40,0:05:12.90,Sub,,0,0,0,,monde. Et c'est ce qui rend cette guerre si bonne à raconter.
+Dialogue: 0,0:05:14.20,0:05:19.58,Sub,,0,0,0,,Mais retenez la leçon du début : tout est parti d'un refus et d'une pique de trop. Les
+Dialogue: 0,0:05:19.58,0:05:24.64,Sub,,0,0,0,,plus grandes légendes de l'industrie sont souvent nées d'une humiliation. Ford ne
+Dialogue: 0,0:05:24.64,0:05:27.71,Sub,,0,0,0,,voulait pas une voiture. Il voulait une revanche.
+Dialogue: 0,0:05:29.01,0:05:36.10,Sub,,0,0,0,,Dix-huit millions refusés. Quatre victoires au Mans. Une guerre de milliardaires.
+Dialogue: 0,0:05:36.10,0:05:39.52,Sub,,0,0,0,,Abonne-toi. Enfin… fais ce que tu veux.

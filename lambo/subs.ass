@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,38,&H00151515,&H00151515,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,60,60,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.50,0:00:13.02,Sub,,0,0,0,,Un riche fermier italien achète la plus belle voiture de sport du monde. Elle tombe en
+Dialogue: 0,0:00:13.02,0:00:18.47,Sub,,0,0,0,,panne sans arrêt. Il va voir le patron en personne pour se plaindre. Et le patron lui
+Dialogue: 0,0:00:18.47,0:00:23.99,Sub,,0,0,0,,répond : va t'occuper de tes tracteurs. Le fermier s'appelle Ferruccio Lamborghini. Et
+Dialogue: 0,0:00:23.99,0:00:29.25,Sub,,0,0,0,,sa vengeance, c'est de construire la marque la plus agressive de la planète. Voici
+Dialogue: 0,0:00:29.25,0:00:32.20,Sub,,0,0,0,,comment une phrase méprisante a créé un mythe.
+Dialogue: 0,0:00:33.50,0:00:38.88,Sub,,0,0,0,,Ferruccio Lamborghini naît en 1916, dans la campagne italienne, dans une famille de
+Dialogue: 0,0:00:38.88,0:00:44.33,Sub,,0,0,0,,paysans. Pendant la guerre, il devient mécanicien pour l'armée, se fait capturer, et
+Dialogue: 0,0:00:44.33,0:00:49.91,Sub,,0,0,0,,passe des années dans un camp de prisonniers… où il répare des machines. À son retour,
+Dialogue: 0,0:00:49.91,0:00:55.23,Sub,,0,0,0,,l'Italie est en ruines, et les fermes manquent de tracteurs. Lui voit ça. Personne
+Dialogue: 0,0:00:55.23,0:00:56.46,Sub,,0,0,0,,d'autre ne le voit.
+Dialogue: 0,0:00:57.76,0:01:04.13,Sub,,0,0,0,,Il achète des véhicules militaires en surplus, les démonte, et en fabrique des tracteurs
+Dialogue: 0,0:01:04.13,0:01:10.20,Sub,,0,0,0,,robustes et pas chers. Lamborghini Trattori explose. Le paysan devenu patron devient
+Dialogue: 0,0:01:10.20,0:01:15.98,Sub,,0,0,0,,riche très vite. Trop riche pour un homme comme lui : il s'offre des Jaguar, des
+Dialogue: 0,0:01:15.98,0:01:21.12,Sub,,0,0,0,,Mercedes, des Maserati… et une Ferrari. La 250 GT. Le début des ennuis.
+Dialogue: 0,0:01:22.42,0:01:28.00,Sub,,0,0,0,,Parce que la Ferrari de Ferruccio, elle, casse. Embrayage fatigué, pannes à répétition,
+Dialogue: 0,0:01:28.00,0:01:33.52,Sub,,0,0,0,,allers-retours à l'atelier. Et le clou du spectacle : en ouvrant le capot, il découvre
+Dialogue: 0,0:01:33.52,0:01:38.52,Sub,,0,0,0,,que le fameux embrayage Ferrari… est le même composant que celui monté sur ses
+Dialogue: 0,0:01:38.52,0:01:43.98,Sub,,0,0,0,,tracteurs. La voiture de rêve partage des pièces avec du matériel agricole. Ferruccio
+Dialogue: 0,0:01:43.98,0:01:46.99,Sub,,0,0,0,,décide d'aller en parler au patron en personne.
+Dialogue: 0,0:01:48.29,0:01:54.14,Sub,,0,0,0,,Enzo Ferrari est un dieu vivant en Italie. Arrogant, redouté, respecté. Ferruccio se
+Dialogue: 0,0:01:54.14,0:02:00.27,Sub,,0,0,0,,présente chez lui, liste les défauts de la voiture, propose des solutions. Et Enzo, vexé
+Dialogue: 0,0:02:00.27,0:02:06.12,Sub,,0,0,0,,qu'un fabricant de tracteurs donne des leçons, lâche la phrase historique : retourne
+Dialogue: 0,0:02:06.12,0:02:11.76,Sub,,0,0,0,,t'occuper de tes tracteurs. Ferruccio sort sans un mot. Et décide, ce jour-là, de
+Dialogue: 0,0:02:11.76,0:02:14.55,Sub,,0,0,0,,construire lui-même la voiture parfaite.
+Dialogue: 0,0:02:15.85,0:02:21.84,Sub,,0,0,0,,1963 : Automobili Lamborghini est fondée, à quelques kilomètres de Maranello. Cerise sur
+Dialogue: 0,0:02:21.84,0:02:27.56,Sub,,0,0,0,,le gâteau : Ferruccio recrute des ingénieurs… chassés chez Ferrari, dont celui qui a
+Dialogue: 0,0:02:27.56,0:02:33.14,Sub,,0,0,0,,dessiné la meilleure Ferrari de l'histoire. Il finance tout avec ses tracteurs. Le
+Dialogue: 0,0:02:33.14,0:02:35.46,Sub,,0,0,0,,taureau s'attaque au cheval cabré.
+Dialogue: 0,0:02:36.76,0:02:42.71,Sub,,0,0,0,,1966 : la Miura. Moteur placé au centre, comme une monoplace de course, silhouette de
+Dialogue: 0,0:02:42.71,0:02:48.60,Sub,,0,0,0,,félidé. Les journalistes cherchent un mot pour décrire ce genre de voiture. Ils n'en
+Dialogue: 0,0:02:48.60,0:02:54.69,Sub,,0,0,0,,trouvent pas : le terme « supercar » est inventé pour elle. La Miura devient la voiture
+Dialogue: 0,0:02:54.69,0:03:00.65,Sub,,0,0,0,,la plus rapide de la production mondiale. Ferrari vient de perdre son monopole sur le
+Dialogue: 0,0:03:00.65,0:03:01.00,Sub,,0,0,0,,rêve.
+Dialogue: 0,0:03:02.30,0:03:08.78,Sub,,0,0,0,,Le logo ? Un taureau. Le signe zodiacal de Ferruccio, né sous le signe du Taureau.
+Dialogue: 0,0:03:08.78,0:03:15.04,Sub,,0,0,0,,Chaque modèle portera le nom d'un taureau de combat légendaire : Miura, Islero,
+Dialogue: 0,0:03:15.04,0:03:21.21,Sub,,0,0,0,,Murciélago. Sauf une : la Countach. Un mot dialectal qu'un designer a lâché en
+Dialogue: 0,0:03:21.21,0:03:24.93,Sub,,0,0,0,,découvrant la voiture, ébahi. Le nom est resté.
+Dialogue: 0,0:03:26.23,0:03:31.78,Sub,,0,0,0,,Les années soixante-dix s'annoncent en apothéose : la Countach et ses portes ciseaux qui
+Dialogue: 0,0:03:31.78,0:03:36.95,Sub,,0,0,0,,s'ouvrent vers le ciel, dessinée par Bertone. La voiture la plus folle jamais vue,
+Dialogue: 0,0:03:36.95,0:03:42.37,Sub,,0,0,0,,affichée dans toutes les chambres d'adolescents du monde. Et puis le choc pétrolier de
+Dialogue: 0,0:03:42.37,0:03:47.85,Sub,,0,0,0,,1973 frappe. Qui achète un V12 de 400 chevaux quand l'essence est rationnée ? Personne.
+Dialogue: 0,0:03:49.15,0:03:54.30,Sub,,0,0,0,,Les ventes s'effondrent. Ferruccio vend ses parts et part élever du vin dans sa
+Dialogue: 0,0:03:54.30,0:03:59.84,Sub,,0,0,0,,campagne. L'usine change de mains plusieurs fois, dérape, dépose le bilan en 1978. La
+Dialogue: 0,0:03:59.84,0:04:05.25,Sub,,0,0,0,,marque au taureau survit dans le rouge, au rythme des repreneurs successifs, chaque
+Dialogue: 0,0:04:05.25,0:04:08.18,Sub,,0,0,0,,nouveau propriétaire la frôlant du précipice.
+Dialogue: 0,0:04:09.48,0:04:16.21,Sub,,0,0,0,,1998 : le salut vient d'un endroit improbable. Audi, la filiale allemande de Volkswagen,
+Dialogue: 0,0:04:16.21,0:04:22.18,Sub,,0,0,0,,rachète Lamborghini. La rigueur germanique rencontre la folie italienne. Usine
+Dialogue: 0,0:04:22.18,0:04:28.83,Sub,,0,0,0,,modernisée, moteurs fiabilisés, caractère intact. Le Gallardo devient la Lamborghini la
+Dialogue: 0,0:04:28.83,0:04:34.95,Sub,,0,0,0,,plus vendue de l'histoire. Puis l'Aventador, le Huracán… et même un SUV, l'Urus.
+Dialogue: 0,0:04:36.25,0:04:41.29,Sub,,0,0,0,,Aujourd'hui : plus de 10 000 voitures vendues par an, des listes d'attente mondiales, et
+Dialogue: 0,0:04:41.29,0:04:45.99,Sub,,0,0,0,,le mot Lamborghini devenu un adjectif pour tout ce qui est excessif et magnifique.
+Dialogue: 0,0:04:45.99,0:04:50.58,Sub,,0,0,0,,L'enfant de paysans moqué par le roi de Maranello a construit un empire mondial.
+Dialogue: 0,0:04:51.88,0:04:56.78,Sub,,0,0,0,,Et l'ironie finale ? Tout est parti d'un embrayage et d'une phrase de trop. Si Enzo
+Dialogue: 0,0:04:56.78,0:05:01.87,Sub,,0,0,0,,Ferrari avait été poli avec son client ce jour-là, il n'y aurait jamais eu de taureau.
+Dialogue: 0,0:05:01.87,0:05:07.07,Sub,,0,0,0,,Souvenez-vous de ça la prochaine fois que vous répondez sèchement à un client mécontent.
+Dialogue: 0,0:05:08.37,0:05:15.93,Sub,,0,0,0,,Un tracteur, une insulte, une revanche. Abonne-toi. Enfin… fais ce que tu veux.
