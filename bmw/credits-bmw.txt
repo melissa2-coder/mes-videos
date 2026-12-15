@@ -1,0 +1,9 @@
+BMW — Comment BMW est devenue BMW — crédits
+
+Voix-off : synthèse vocale Microsoft Edge TTS (fr-FR-HenriNeural)
+Images : générées par IA (Black Forest API), style photo documentaire / archives
+Ambiance sonore : générée procéduralement (bruit filtré + houle lente, sans licence tierce)
+Montage : ffmpeg (pipeline build.py)
+
+Repères historiques : BMW fondée le 7 mars 1916 à Munich ;
+sauvetage de décembre 1959 (Herbert Quandt) ; Mini 1994 ; Rolls-Royce 1998.
