@@ -31,67 +31,55 @@ def pastel_bg(dr, t):
 
 def character(dr, cx, base_y, s, t, talking=True, hoodie=(52, 108, 217), tee=(255, 208, 40),
               blink_cycle=2.6, wave=True, name=None):
-    """Dessine un personnage cartoon (grosse tête ronde, grands yeux). s = échelle."""
+    """Stickman : tête ronde blanche, yeux points noirs, corps en lignes noires.
+    Le héros garde son sweat bleu + t-shirt jaune (seules couleurs)."""
     bob = math.sin(t * 3.0) * 6 * s
     hy = base_y - 210 * s + bob          # centre tête
-    hr = 105 * s                          # rayon tête
-    # corps (sweat à capuche)
-    bw, bh = 190 * s, 170 * s
-    by = hy + hr + 8 * s
-    dr.rounded_rectangle([cx - bw/2, by, cx + bw/2, by + bh + 60*s], radius=40*s,
-                         fill=hoodie, outline=(15, 15, 20), width=max(4, int(7*s)))
-    # t-shirt jaune (V au col)
-    dr.polygon([(cx - 42*s, by), (cx + 42*s, by), (cx, by + 70*s)], fill=tee)
-    # bras qui salue (gauche) — rotation oscillante
-    shoulder = (cx - bw/2 + 10*s, by + 24*s)
-    ang = (-0.9 + 0.45 * math.sin(t * 5.0)) if wave else (-0.55 + 0.06 * math.sin(t * 2.0))
-    L = 120 * s
-    hx = shoulder[0] + L * math.sin(ang)
+    hr = 78 * s                           # rayon tête
+    ny = hy + hr + 150 * s                # hanche (base du torse)
+    # jambes
+    dr.line([(cx, ny), (cx - 34 * s, base_y)], fill=(20, 20, 25), width=max(4, int(7 * s)))
+    dr.line([(cx, ny), (cx + 34 * s, base_y)], fill=(20, 20, 25), width=max(4, int(7 * s)))
+    # torse : sweat bleu (rectangle arrondi) + t-shirt jaune visible au col
+    top_y = hy + hr + 10 * s
+    dr.line([(cx, top_y), (cx, ny)], fill=(20, 20, 25), width=max(4, int(8 * s)))
+    dr.rounded_rectangle([cx - 40 * s, top_y + 6 * s, cx + 40 * s, ny - 4 * s], radius=14 * s,
+                         fill=hoodie, outline=(20, 20, 25), width=max(3, int(6 * s)))
+    dr.polygon([(cx - 20 * s, top_y + 4 * s), (cx + 20 * s, top_y + 4 * s), (cx, top_y + 38 * s)], fill=tee)
+    # bras : gauche qui salue (rotation), droit levé/posé
+    shoulder = (cx - 36 * s, top_y + 16 * s)
+    ang = (-0.95 + 0.45 * math.sin(t * 5.0)) if wave else (-0.35 + 0.06 * math.sin(t * 2.0))
+    L = 95 * s
+    hx = shoulder[0] - L * math.sin(-ang)
     hy2 = shoulder[1] - L * math.cos(ang)
-    dr.line([shoulder, (hx, hy2)], fill=hoodie, width=max(8, int(22*s)))
-    dr.ellipse([hx - 16*s, hy2 - 16*s, hx + 16*s, hy2 + 16*s], fill=(255, 219, 172),
-               outline=(15, 15, 20), width=max(3, int(6*s)))
-    # bras droit posé
-    dr.line([(cx + bw/2 - 10*s, by + 30*s), (cx + bw/2 + 34*s, by + 95*s)],
-            fill=hoodie, width=max(8, int(22*s)))
-    dr.ellipse([cx + bw/2 + 22*s - 15*s, by + 95*s - 15*s, cx + bw/2 + 22*s + 15*s, by + 95*s + 15*s],
-               fill=(255, 219, 172), outline=(15, 15, 20), width=max(3, int(6*s)))
-    # tête
-    dr.ellipse([cx - hr, hy - hr, cx + hr, hy + hr], fill=(255, 219, 172),
-               outline=(15, 15, 20), width=max(5, int(8*s)))
-    # cheveux
-    dr.pieslice([cx - hr, hy - hr, cx + hr, hy + hr], 180, 360,
-                fill=(46, 38, 34), outline=(15, 15, 20), width=max(4, int(6*s)))
-    dr.rectangle([cx - hr, hy - hr*0.45, cx + hr, hy - hr*0.15],
-                 fill=(255, 219, 172))  # redescend le front
-    dr.line([(cx - hr, hy - hr*0.45), (cx - hr, hy - hr*0.15)], fill=(15, 15, 20), width=max(4, int(6*s)))
-    dr.line([(cx + hr, hy - hr*0.45), (cx + hr, hy - hr*0.15)], fill=(15, 15, 20), width=max(4, int(6*s)))
-    # yeux (clignement)
+    dr.line([shoulder, (hx, hy2)], fill=(20, 20, 25), width=max(4, int(7 * s)))
+    dr.line([(cx + 36 * s, top_y + 16 * s), (cx + 78 * s, top_y + 80 * s)],
+            fill=(20, 20, 25), width=max(4, int(7 * s)))
+    # tête blanche
+    dr.ellipse([cx - hr, hy - hr, cx + hr, hy + hr], fill=(255, 255, 255),
+               outline=(20, 20, 25), width=max(5, int(8 * s)))
+    # yeux points (clignement)
     blink = (t % blink_cycle) < 0.12
-    er = 40 * s
-    for dx in (-48 * s, 48 * s):
-        ex, ey = cx + dx, hy - 8 * s
-        dr.ellipse([ex - er, ey - er, ex + er, ey + er], fill=(255, 255, 255),
-                   outline=(15, 15, 20), width=max(4, int(7*s)))
+    for dx in (-26 * s, 26 * s):
+        ex, ey = cx + dx, hy - 10 * s
         if not blink:
-            pr = 13 * s
-            px, py = ex + 6*s, ey + 4*s
-            dr.ellipse([px - pr, py - pr, px + pr, py + pr], fill=(10, 10, 14))
+            r = 5 * s
+            dr.ellipse([ex - r, ey - r, ex + r, ey + r], fill=(20, 20, 25))
         else:
-            dr.line([(ex - er*0.7, ey), (ex + er*0.7, ey)], fill=(10, 10, 14), width=max(4, int(8*s)))
-    # bouche qui parle
-    mo = 6 + (20 + 14 * math.sin(t * 11.0)) * (1.0 if talking else 0.0)
-    dr.ellipse([cx - 34*s, hy + 38*s - mo*s/2, cx + 34*s, hy + 38*s + mo*s/2],
-               fill=(140, 40, 45), outline=(15, 15, 20), width=max(4, int(6*s)))
+            dr.line([(ex - 6 * s, ey), (ex + 6 * s, ey)], fill=(20, 20, 25), width=max(3, int(5 * s)))
+    # bouche qui parle (petit ovale noir)
+    mo = 2 + (9 + 6 * math.sin(t * 11.0)) * (1.0 if talking else 0.0)
+    dr.ellipse([cx - 10 * s, hy + 20 * s - mo * s / 2, cx + 10 * s, hy + 20 * s + mo * s / 2],
+               fill=(20, 20, 25))
     # étiquette prénom
     if name:
         f = ImageFont.truetype(FONT, int(26 * s))
         tb = dr.textbbox((0, 0), name, font=f)
         tw = tb[2] - tb[0]
-        nx, ny = cx, by + bh + 78*s
-        dr.rounded_rectangle([nx - tw/2 - 16*s, ny - 26*s, nx + tw/2 + 16*s, ny + 26*s],
+        nx, ny2 = cx, base_y + 22 * s
+        dr.rounded_rectangle([nx - tw/2 - 16*s, ny2 - 26*s, nx + tw/2 + 16*s, ny2 + 26*s],
                              radius=14*s, fill=(255, 255, 255), outline=(15, 15, 20), width=max(3, int(5*s)))
-        dr.text((nx - tw/2, ny - (tb[3] - tb[1])/2 - tb[1]), name, font=f, fill=(20, 20, 25))
+        dr.text((nx - tw/2, ny2 - (tb[3] - tb[1])/2 - tb[1]), name, font=f, fill=(20, 20, 25))
 
 def speech_bubble(dr, cx, cy, line, sub, t):
     # apparition avec petit rebond
