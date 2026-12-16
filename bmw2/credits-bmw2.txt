@@ -1,0 +1,16 @@
+Vidéo : « L'HISTOIRE DE BMW » (version cartoon) — 5:34, 1280x720, 25 fps
+
+Voix-off            : synthèse vocale Microsoft Edge TTS, voix fr-FR-HenriNeural
+Images              : illustrations cartoon générées par IA (Black Forest API),
+                      style dessin animé « storytelling YouTube » (personnages fictifs)
+Mini-vidés animées  : animations originales dessinées programmatiquement (Pillow)
+Montage / effets    : FFmpeg (zoompan, sous-titres libass, mixage ambience)
+Sous-titres         : incrustés (fichier .ass, police DejaVu Sans — licence libre)
+Musique d'ambiance  : nappe sonore générée procéduralement (numpy), sans droits tiers
+
+Personnages fictifs inspirés de l'histoire réelle de BMW : toute ressemblance
+avec des personnes réelles autres que les figures historiques citées
+(Herbert Quandt, le Baron Rouge) serait fortuite.
+
+Sources : histoire de la marque BMW (1916-2024), Isetta, BMW 1500 « Neue Klasse »,
+division BMW M (1972), bataille Rolls-Royce (1998).
