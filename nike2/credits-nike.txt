@@ -1,0 +1,17 @@
+Vidéo : « L'HISTOIRE DE NIKE » (style stickman) — 5:41, 1280x720, 25 fps
+
+Voix-off            : synthèse vocale Microsoft Edge TTS, voix fr-FR-HenriNeural
+Images              : illustrations stickman minimalistes générées par IA (Black Forest API),
+                      noir et blanc, personnages fictifs
+Mini-vidés animées  : animations originales dessinées programmatiquement (Pillow),
+                      stickman animé avec bulle de dialogue
+Montage / effets    : FFmpeg (zoompan, sous-titres libass, mixage ambience)
+Sous-titres         : incrustés (fichier .ass, police DejaVu Sans — licence libre)
+Musique d'ambiance  : nappe sonore générée procéduralement (numpy), sans droits tiers
+
+Personnages fictifs inspirés de l'histoire réelle de Nike / Blue Ribbon Sports :
+toute ressemblance avec des personnes réelles autres que les figures historiques citées
+(Bill Bowerman, Phil Knight, Carolyn Davidson, Michael Jordan, Gary Gilmore) serait fortuite.
+
+Sources : histoire de Nike / Blue Ribbon Sports (1964-2024), Swoosh (Carolyn Davidson, 1971),
+Air Jordan (1984), slogan « Just Do It » (1988), Nike MUSEUM (waffle iron).

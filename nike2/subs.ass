@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,38,&H00151515,&H00151515,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,60,60,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.50,0:00:13.91,Sub,,0,0,0,,En 1971, une étudiante en design reçoit trente-cinq dollars pour dessiner un logo. Ce
+Dialogue: 0,0:00:13.91,0:00:20.47,Sub,,0,0,0,,logo vaut aujourd'hui plus de vingt-six milliards de dollars. Elle ne le savait pas. Et
+Dialogue: 0,0:00:20.47,0:00:25.00,Sub,,0,0,0,,son patron non plus. Voici l'histoire de Nike. Accroche-toi.
+Dialogue: 0,0:00:26.30,0:00:33.21,Sub,,0,0,0,,Salut, c'est encore moi. Le gars de la dérive. Cette fois, pas d'océan : juste un coffre
+Dialogue: 0,0:00:33.21,0:00:35.42,Sub,,0,0,0,,de voiture plein de baskets.
+Dialogue: 0,0:00:36.42,0:00:42.48,Sub,,0,0,0,,Tout commence en 1964. Un coach d'athlétisme, Bill Bowerman, et un coureur moyennement
+Dialogue: 0,0:00:42.48,0:00:48.62,Sub,,0,0,0,,doué, Phil Knight, décident de vendre des chaussures japonaises… depuis le coffre d'une
+Dialogue: 0,0:00:48.62,0:00:54.34,Sub,,0,0,0,,voiture. Leur boîte s'appelle Blue Ribbon Sports. Traduction : zéro glamour, zéro
+Dialogue: 0,0:00:54.34,0:00:56.31,Sub,,0,0,0,,budget, tout dans le coffre.
+Dialogue: 0,0:00:57.61,0:01:03.72,Sub,,0,0,0,,Pour obtenir le contrat avec le fabricant japonais Onitsuka, Knight raconte au téléphone
+Dialogue: 0,0:01:03.72,0:01:09.69,Sub,,0,0,0,,que sa société existe déjà. Elle n'existe pas. Il improvise un nom, signe, et fonde la
+Dialogue: 0,0:01:09.69,0:01:14.82,Sub,,0,0,0,,boîte dans la foulée. L'entreprise est née d'un mensonge. Excellent début.
+Dialogue: 0,0:01:16.12,0:01:23.50,Sub,,0,0,0,,Née d'un mensonge au téléphone. Franchement, même mon cargo était plus honnête. Bon. Il
+Dialogue: 0,0:01:23.50,0:01:25.20,Sub,,0,0,0,,m'a abandonné aussi.
+Dialogue: 0,0:01:26.20,0:01:32.31,Sub,,0,0,0,,Pendant ce temps, le coach Bowerman bricole des semelles dans son garage. Son arme
+Dialogue: 0,0:01:32.31,0:01:38.63,Sub,,0,0,0,,secrète ? Le gaufrier de sa femme. Il verse du caoutchouc dedans, et paf : la semelle
+Dialogue: 0,0:01:38.63,0:01:45.11,Sub,,0,0,0,,gaufrée qui accroche la piste. Sa femme n'a jamais vraiment pardonné. La course à pied,
+Dialogue: 0,0:01:45.11,0:01:46.60,Sub,,0,0,0,,elle, a tout changé.
+Dialogue: 0,0:01:47.90,0:01:54.82,Sub,,0,0,0,,1971 : les Japonais, fatigués des litiges, décident de les virer et de vendre en direct.
+Dialogue: 0,0:01:54.82,0:02:01.58,Sub,,0,0,0,,Fin du monde ? Non. Knight avait déjà une usine en préparation, une marque à inventer,
+Dialogue: 0,0:02:01.58,0:02:08.43,Sub,,0,0,0,,et un nom sorti d'un rêve : Nike, la déesse grecque de la victoire. Le deuxième choix ?
+Dialogue: 0,0:02:08.43,0:02:12.91,Sub,,0,0,0,,Dimension Six. On est passés très, très près du ridicule.
+Dialogue: 0,0:02:14.21,0:02:20.07,Sub,,0,0,0,,Le logo, le fameux Swoosh, est dessiné par Carolyn Davidson, une étudiante. Rémunération
+Dialogue: 0,0:02:20.07,0:02:25.81,Sub,,0,0,0,,: trente-cinq dollars, environ deux heures de travail. Des années plus tard, la marque
+Dialogue: 0,0:02:25.81,0:02:31.54,Sub,,0,0,0,,la rappelle pour la remercier : une bague en diamant gravée du Swoosh… et des actions.
+Dialogue: 0,0:02:31.54,0:02:37.14,Sub,,0,0,0,,Aujourd'hui, ces actions valent une fortune. Le plus gros pourboire de l'histoire du
+Dialogue: 0,0:02:37.14,0:02:37.61,Sub,,0,0,0,,design.
+Dialogue: 0,0:02:38.91,0:02:45.09,Sub,,0,0,0,,1984 : Nike joue sa survie et parie tout sur un rookie de basket, Michael Jordan. Lui,
+Dialogue: 0,0:02:45.09,0:02:51.42,Sub,,0,0,0,,il veut signer chez Adidas. C'est sa mère qui le pousse à aller écouter Nike. Résultat :
+Dialogue: 0,0:02:51.42,0:02:57.25,Sub,,0,0,0,,les Air Jordan, prévues pour trois millions de ventes, en écoulent cent vingt-six
+Dialogue: 0,0:02:57.25,0:03:02.21,Sub,,0,0,0,,millions. Le plus gros pari de l'histoire de la mode sportive. Gagné.
+Dialogue: 0,0:03:03.51,0:03:11.26,Sub,,0,0,0,,Sa mère a dit oui à Nike à la place d'Adidas. Résultat : un milliard. Maman a toujours
+Dialogue: 0,0:03:11.26,0:03:14.59,Sub,,0,0,0,,raison. La mienne aussi. Normalement.
+Dialogue: 0,0:03:15.59,0:03:21.98,Sub,,0,0,0,,1988 : le slogan. Just Do It s'inspire des derniers mots d'un condamné à mort, Gary
+Dialogue: 0,0:03:21.98,0:03:28.37,Sub,,0,0,0,,Gilmore : Let's do it. Un publicitaire trouve la phrase, la retourne, et en fait le
+Dialogue: 0,0:03:28.37,0:03:34.46,Sub,,0,0,0,,mantra de plusieurs générations. Personne ne connaît l'origine. Maintenant, si.
+Dialogue: 0,0:03:35.76,0:03:41.12,Sub,,0,0,0,,Puis, les scandales. Des ateliers clandestins en Asie, des conditions de travail
+Dialogue: 0,0:03:41.12,0:03:46.68,Sub,,0,0,0,,indignes, des manifestations sur tous les continents. Nike devient le symbole de la
+Dialogue: 0,0:03:46.68,0:03:52.31,Sub,,0,0,0,,mondialisation qui dérape. La marque promet de changer… et finit par transformer ses
+Dialogue: 0,0:03:52.31,0:03:55.80,Sub,,0,0,0,,excuses en campagne publicitaire. Le culot a du bon.
+Dialogue: 0,0:03:57.10,0:04:02.79,Sub,,0,0,0,,Aujourd'hui : le Swoosh est l'un des logos les plus reconnaissables de la planète, plus
+Dialogue: 0,0:04:02.79,0:04:08.03,Sub,,0,0,0,,de cinquante milliards de dollars de chiffre d'affaires, des milliards de paires
+Dialogue: 0,0:04:08.03,0:04:13.47,Sub,,0,0,0,,vendues. Et devinez ce qui est exposé au musée de la marque ? Le gaufrier. Le vrai.
+Dialogue: 0,0:04:13.47,0:04:16.68,Sub,,0,0,0,,Celui de madame Bowerman. Il n'a pas eu le choix.
+Dialogue: 0,0:04:17.98,0:04:24.84,Sub,,0,0,0,,La leçon ? Un gaufrier peut causer plus de dégâts qu'une tempête. Moi, la tempête, je
+Dialogue: 0,0:04:24.84,0:04:26.54,Sub,,0,0,0,,m'en souviens encore.
+Dialogue: 0,0:04:27.54,0:04:33.49,Sub,,0,0,0,,La suite, presque ironique : la chaussure la plus chère jamais vendue aux enchères,
+Dialogue: 0,0:04:33.49,0:04:39.44,Sub,,0,0,0,,c'est une paire de Jordan. Deux millions deux cent mille dollars. Pour des baskets.
+Dialogue: 0,0:04:39.44,0:04:42.66,Sub,,0,0,0,,L'argent ne court plus, les gars. Il dribble.
+Dialogue: 0,0:04:43.96,0:04:49.71,Sub,,0,0,0,,Et le logo ? Le Swoosh n'a jamais changé. Pas une ligne modifiée en cinquante ans. Le
+Dialogue: 0,0:04:49.71,0:04:55.52,Sub,,0,0,0,,design le plus rentable de l'histoire, payé trente-cinq dollars. Il a fallu des années
+Dialogue: 0,0:04:55.52,0:04:59.51,Sub,,0,0,0,,au patron pour comprendre ce qu'il avait acheté ce jour-là.
+Dialogue: 0,0:05:00.81,0:05:07.16,Sub,,0,0,0,,La leçon ? Nike ne vend pas des chaussures. Elle vend l'idée que tu pourrais devenir
+Dialogue: 0,0:05:07.16,0:05:13.58,Sub,,0,0,0,,quelqu'un de mieux. Ça marche tellement bien que j'y ai cru. Et pourtant, je ne cours
+Dialogue: 0,0:05:13.58,0:05:14.71,Sub,,0,0,0,,jamais. Jamais.
+Dialogue: 0,0:05:16.01,0:05:21.85,Sub,,0,0,0,,De trente-cinq dollars à vingt-six milliards : un mensonge au téléphone, un gaufrier
+Dialogue: 0,0:05:21.85,0:05:27.34,Sub,,0,0,0,,volé à sa femme, et une déesse grecque. Abonne-toi. Enfin… fais ce que tu veux.
