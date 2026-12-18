@@ -1,0 +1,78 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,38,&H00151515,&H00151515,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,60,60,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.50,0:00:13.13,Sub,,0,0,0,,Deux garçons dans un garage. Une calculatrice vendue, une camionnette vendue, un
+Dialogue: 0,0:00:13.13,0:00:19.25,Sub,,0,0,0,,fondateur viré de sa propre boîte, et le plus grand comeback de l'histoire du business.
+Dialogue: 0,0:00:19.25,0:00:22.00,Sub,,0,0,0,,Voici l'histoire d'Apple. Accroche-toi.
+Dialogue: 0,0:00:23.30,0:00:28.86,Sub,,0,0,0,,1976 : Steve Jobs et Steve Wozniak. Woz est un génie de l'électronique, timide et
+Dialogue: 0,0:00:28.86,0:00:34.84,Sub,,0,0,0,,gentil. Jobs ne sait pas souder, mais il vend du rêve mieux que personne. Pour financer
+Dialogue: 0,0:00:34.84,0:00:40.88,Sub,,0,0,0,,les premières machines, Woz vend sa calculatrice HP, Jobs vend sa camionnette. L'Apple I
+Dialogue: 0,0:00:40.88,0:00:46.72,Sub,,0,0,0,,naît dans le garage des parents. Le plus grand empire technologique du monde commence
+Dialogue: 0,0:00:46.72,0:00:48.30,Sub,,0,0,0,,par une petite annonce.
+Dialogue: 0,0:00:49.60,0:00:55.01,Sub,,0,0,0,,L'Apple II est un carton : la première machine grand public avec écran couleur et
+Dialogue: 0,0:00:55.01,0:01:00.68,Sub,,0,0,0,,disquettes. En 1980, l'entrée en Bourse d'Apple crée plus de millionnaires en un jour
+Dialogue: 0,0:01:00.68,0:01:06.15,Sub,,0,0,0,,qu'aucune entreprise depuis Ford. Woz donne ses propres actions aux employés qu'il
+Dialogue: 0,0:01:06.15,0:01:11.16,Sub,,0,0,0,,apprécie. Jobs, lui, garde tout. Les deux Steve ne seront jamais les mêmes.
+Dialogue: 0,0:01:12.46,0:01:17.95,Sub,,0,0,0,,Une calculatrice et une camionnette. Voilà les débuts de la marque aux trois mille
+Dialogue: 0,0:01:17.95,0:01:23.64,Sub,,0,0,0,,milliards de dollars. Moi, j'ai embarqué avec un radeau, un sac percé et de l'espoir.
+Dialogue: 0,0:01:23.64,0:01:27.46,Sub,,0,0,0,,L'espoir, en mer, ça flotte moins longtemps qu'un camion.
+Dialogue: 0,0:01:28.46,0:01:34.86,Sub,,0,0,0,,1983 : Jobs veut un patron adulte pour gérer l'entreprise. Il recrute John Sculley, le
+Dialogue: 0,0:01:34.86,0:01:41.41,Sub,,0,0,0,,directeur de Pepsi, avec la phrase la plus célèbre du business : Tu veux vendre de l'eau
+Dialogue: 0,0:01:41.41,0:01:47.81,Sub,,0,0,0,,sucrée toute ta vie, ou tu veux changer le monde ? Sculley vient. Le Macintosh sort en
+Dialogue: 0,0:01:47.81,0:01:54.36,Sub,,0,0,0,,1984. Révolutionnaire... et commercial, c'est une catastrophe. Trop cher, trop lent, pas
+Dialogue: 0,0:01:54.36,0:01:55.62,Sub,,0,0,0,,assez de mémoire.
+Dialogue: 0,0:01:56.92,0:02:03.77,Sub,,0,0,0,,1985 : les ventes plombent, la guerre ouverte avec Sculley tourne court. Le conseil
+Dialogue: 0,0:02:03.77,0:02:10.61,Sub,,0,0,0,,d'administration vire Jobs. De sa propre entreprise. À trente ans, le fondateur est
+Dialogue: 0,0:02:10.61,0:02:17.86,Sub,,0,0,0,,dehors. Il fonde NeXT, rachète une petite boîte d'animation nommée Pixar, et bouillonne.
+Dialogue: 0,0:02:17.86,0:02:21.00,Sub,,0,0,0,,Vexé. Très riche plus tard. Mais vexé.
+Dialogue: 0,0:02:22.30,0:02:28.62,Sub,,0,0,0,,Pendant ce temps, Apple dérive. Les PDG se succèdent, les produits se ressemblent, les
+Dialogue: 0,0:02:28.62,0:02:34.94,Sub,,0,0,0,,prix dérapent. Microsoft vend Windows partout, à tout le monde. Le Newton, l'assistant
+Dialogue: 0,0:02:34.94,0:02:41.33,Sub,,0,0,0,,personnel d'Apple, arrive trop tôt, trop cher, et rate complètement. En 1996, Apple est
+Dialogue: 0,0:02:41.33,0:02:46.03,Sub,,0,0,0,,à quatre-vingt-dix jours de la faillite. Quatre-vingt-dix jours.
+Dialogue: 0,0:02:47.33,0:02:52.91,Sub,,0,0,0,,Quatre-vingt-dix jours avant la faillite. Moi, à la dérive, j'ai compté autrement :
+Dialogue: 0,0:02:52.91,0:02:58.75,Sub,,0,0,0,,quatre cent trente-huit jours. La différence, c'est que moi j'avais pas d'actionnaires.
+Dialogue: 0,0:02:58.75,0:03:03.85,Sub,,0,0,0,,Juste des poissons. Enfin... les poissons non plus, ils avaient pas dit oui.
+Dialogue: 0,0:03:04.85,0:03:10.80,Sub,,0,0,0,,1997 : Apple rachète NeXT pour ramener son système... et Jobs avec. Le retour. Il
+Dialogue: 0,0:03:10.80,0:03:17.25,Sub,,0,0,0,,simplifie la gamme de quinze produits à quatre, signe un accord avec Microsoft, l'ennemi
+Dialogue: 0,0:03:17.25,0:03:23.42,Sub,,0,0,0,,juré, et lance la campagne Think different. Puis l'iMac : un ordinateur translucide,
+Dialogue: 0,0:03:23.42,0:03:29.58,Sub,,0,0,0,,coloré, avec une poignée. Une poignée sur un ordinateur. Personne n'en avait besoin.
+Dialogue: 0,0:03:29.58,0:03:31.64,Sub,,0,0,0,,Tout le monde en voulait un.
+Dialogue: 0,0:03:32.94,0:03:38.72,Sub,,0,0,0,,2001 : l'iPod. Mille chansons dans votre poche. Les lecteurs de musique numérique
+Dialogue: 0,0:03:38.72,0:03:45.01,Sub,,0,0,0,,existaient déjà, moches et compliqués. Jobs les rend simplement désirables. iTunes suit,
+Dialogue: 0,0:03:45.01,0:03:50.65,Sub,,0,0,0,,et l'industrie musicale, qui combattait le numérique à coups de procès, se fait
+Dialogue: 0,0:03:50.65,0:03:54.51,Sub,,0,0,0,,révolutionner par un fabricant d'ordinateurs. Élégant.
+Dialogue: 0,0:03:55.81,0:04:02.78,Sub,,0,0,0,,Mille chansons dans la poche. Moi, j'avais une chanson dans la tête, pendant quatre cent
+Dialogue: 0,0:04:02.78,0:04:09.67,Sub,,0,0,0,,trente-huit jours. Toujours la même. Mes excuses à mes neurones, qui ont adoré ça. Non.
+Dialogue: 0,0:04:09.67,0:04:11.33,Sub,,0,0,0,,Elles ont détesté ça.
+Dialogue: 0,0:04:12.33,0:04:18.89,Sub,,0,0,0,,2007 : la keynote. Jobs sort un téléphone de sa poche. Écran tactile, pas de clavier,
+Dialogue: 0,0:04:18.89,0:04:25.06,Sub,,0,0,0,,pas de stylet. Les patrons de Nokia et BlackBerry ricanent : les claviers, c'est
+Dialogue: 0,0:04:25.06,0:04:31.85,Sub,,0,0,0,,l'avenir. Aujourd'hui, l'iPhone a rapporté plus d'argent que tout ce qu'Apple avait fait
+Dialogue: 0,0:04:31.85,0:04:38.25,Sub,,0,0,0,,avant. Le téléphone a mangé l'ordinateur, l'appareil photo, le GPS, et le baladeur.
+Dialogue: 0,0:04:38.25,0:04:38.64,Sub,,0,0,0,,Tout.
+Dialogue: 0,0:04:39.94,0:04:46.75,Sub,,0,0,0,,Le téléphone qui a mangé l'ordinateur, l'appareil photo et le GPS. Moi, mon téléphone
+Dialogue: 0,0:04:46.75,0:04:53.49,Sub,,0,0,0,,est tombé à la mer le premier jour. La mer a mangé mon contact. Depuis, je parle aux
+Dialogue: 0,0:04:53.49,0:04:55.58,Sub,,0,0,0,,nuages. Ils répondent pas.
+Dialogue: 0,0:04:56.58,0:05:01.80,Sub,,0,0,0,,2011 : Jobs meurt à cinquante-six ans, quelques semaines après avoir quitté la
+Dialogue: 0,0:05:01.80,0:05:07.35,Sub,,0,0,0,,direction. Son dernier conseil à son successeur : ne me demande pas ce que j'aurais
+Dialogue: 0,0:05:07.35,0:05:13.04,Sub,,0,0,0,,fait. Décide toi-même. L'entreprise devient la première au monde à dépasser les trois
+Dialogue: 0,0:05:13.04,0:05:17.12,Sub,,0,0,0,,mille milliards de dollars de valeur. Trois mille. Milliards.
+Dialogue: 0,0:05:18.42,0:05:23.67,Sub,,0,0,0,,Aujourd'hui, la pomme croquée est l'un des logos les plus connus de la planète. La
+Dialogue: 0,0:05:23.67,0:05:28.78,Sub,,0,0,0,,légende raconte un hommage à Alan Turing, le génie qui a percé le code d'Enigma,
+Dialogue: 0,0:05:28.78,0:05:34.35,Sub,,0,0,0,,retrouvé mort après avoir croqué une pomme empoisonnée. Le designer dit : faux, c'était
+Dialogue: 0,0:05:34.35,0:05:39.85,Sub,,0,0,0,,juste une pomme, avec une bouchée pour l'échelle. La vraie histoire est toujours moins
+Dialogue: 0,0:05:39.85,0:05:41.00,Sub,,0,0,0,,poétique. Dommage.
+Dialogue: 0,0:05:42.30,0:05:47.59,Sub,,0,0,0,,La leçon ? Apple n'a pas inventé l'ordinateur, ni le lecteur de musique, ni le
+Dialogue: 0,0:05:47.59,0:05:53.41,Sub,,0,0,0,,smartphone. Elle a pris des idées qui existaient et les a rendues désirables, simples,
+Dialogue: 0,0:05:53.41,0:05:59.10,Sub,,0,0,0,,évidentes. Le génie, c'est rarement inventer. C'est faire croire que c'était évident
+Dialogue: 0,0:05:59.10,0:06:00.18,Sub,,0,0,0,,depuis le début.
+Dialogue: 0,0:06:01.48,0:06:07.33,Sub,,0,0,0,,Récapitulons : une calculatrice vendue, une camionnette vendue, un fondateur viré à
+Dialogue: 0,0:06:07.33,0:06:13.33,Sub,,0,0,0,,trente ans, un retour en 1997, une poignée sur un ordinateur, mille chansons dans une
+Dialogue: 0,0:06:13.33,0:06:19.39,Sub,,0,0,0,,poche, et un téléphone qui a mangé le reste. Abonne-toi. Enfin... fais ce que tu veux.

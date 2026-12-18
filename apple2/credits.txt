@@ -1,0 +1,9 @@
+Crédits — « L'HISTOIRE D'APPLE »
+
+Voix off : Microsoft Henri (fr-FR) via edge-tts (synthèse vocale)
+Scénario, images et montage : illustrations stickman originales dessinées en Python (Pillow,
+moteur sticklib), montage FFmpeg (imageio-ffmpeg), sous-titres ASS,
+ambiance sonore générée (numpy), mini-vidéos animées 25 fps (Pillow)
+
+Sujets : Apple — histoire, anecdotes et chiffres publics.
+Tagline : « Abonne-toi. Enfin… fais ce que tu veux. »

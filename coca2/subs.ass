@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,38,&H00151515,&H00151515,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,60,60,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.50,0:00:12.89,Sub,,0,0,0,,Une boisson inventée par un pharmacien drogué aux antalgiques, devenue la marque la plus
+Dialogue: 0,0:00:12.89,0:00:18.27,Sub,,0,0,0,,célèbre de la planète, qui a changé la couleur du Père Noël et dont la recette dort dans
+Dialogue: 0,0:00:18.27,0:00:21.95,Sub,,0,0,0,,un coffre-fort. Voici l'histoire du Coca-Cola. Accroche-toi.
+Dialogue: 0,0:00:23.25,0:00:29.23,Sub,,0,0,0,,1886, Atlanta. John Pemberton, pharmacien blessé pendant la guerre de Sécession,
+Dialogue: 0,0:00:29.23,0:00:35.59,Sub,,0,0,0,,accroché à la morphine, cherche un remède miracle. Il mélange des feuilles de coca et
+Dialogue: 0,0:00:35.59,0:00:41.58,Sub,,0,0,0,,des noix de kola avec de l'eau gazeuse. Résultat vendu cinq cents le verre, à la
+Dialogue: 0,0:00:41.58,0:00:47.49,Sub,,0,0,0,,fontaine du drugstore. Neuf verres par jour. Neuf. Le compte est lent au début.
+Dialogue: 0,0:00:48.79,0:00:54.65,Sub,,0,0,0,,Le comptable de l'histoire, Frank Robinson, a un talent caché : la calligraphie. Il
+Dialogue: 0,0:00:54.65,0:01:00.79,Sub,,0,0,0,,écrit Coca-Cola avec une jolie écriture bouclée, et propose le nom. Ce logo ne changera
+Dialogue: 0,0:01:00.79,0:01:06.79,Sub,,0,0,0,,presque jamais. Le produit, lui, changeait de recette presque tous les mois. Le logo,
+Dialogue: 0,0:01:06.79,0:01:09.33,Sub,,0,0,0,,première vraie fortune de la marque.
+Dialogue: 0,0:01:10.63,0:01:16.29,Sub,,0,0,0,,1888 : Pemberton meurt ruiné et malade. Avant de partir, il vend des parts de sa formule
+Dialogue: 0,0:01:16.29,0:01:21.63,Sub,,0,0,0,,à peu près n'importe qui. Un homme d'affaires, Asa Candler, récupère finalement les
+Dialogue: 0,0:01:21.63,0:01:26.96,Sub,,0,0,0,,droits pour deux mille trois cents dollars. Deux mille trois cents. Aujourd'hui, la
+Dialogue: 0,0:01:26.96,0:01:31.98,Sub,,0,0,0,,marque pèse plus de deux cents milliards. Probablement la meilleure affaire de
+Dialogue: 0,0:01:31.98,0:01:33.46,Sub,,0,0,0,,l'histoire du commerce.
+Dialogue: 0,0:01:34.76,0:01:39.86,Sub,,0,0,0,,Deux mille trois cents dollars pour la formule du Coca-Cola. Et moi qui me plains
+Dialogue: 0,0:01:39.86,0:01:45.35,Sub,,0,0,0,,d'avoir troqué mon radeau contre des sardines. Enfin... en vrai, j'aurais dû garder les
+Dialogue: 0,0:01:45.35,0:01:45.92,Sub,,0,0,0,,sardines.
+Dialogue: 0,0:01:46.92,0:01:53.52,Sub,,0,0,0,,1899 : deux avocats achètent les droits d'embouteillage pour un dollar. Un dollar. Un
+Dialogue: 0,0:01:53.52,0:01:59.89,Sub,,0,0,0,,seul. Ils pensent faire une petite affaire tranquille en bouteilles. Résultat : un
+Dialogue: 0,0:01:59.89,0:02:06.56,Sub,,0,0,0,,empire. Candler, lui, est persuadé que les bouteilles sont une mode passagère. La mode
+Dialogue: 0,0:02:06.56,0:02:07.65,Sub,,0,0,0,,dure toujours.
+Dialogue: 0,0:02:08.95,0:02:14.43,Sub,,0,0,0,,La vraie invention de Coca-Cola, ce n'est pas le goût. C'est le marketing. Coupons
+Dialogue: 0,0:02:14.43,0:02:20.05,Sub,,0,0,0,,d'essai gratuits par millions, calendriers, horloges murales, verres gravés, cadeaux
+Dialogue: 0,0:02:20.05,0:02:25.60,Sub,,0,0,0,,partout. D'abord on donne, ensuite on fait aimer, ensuite on fait payer. La recette
+Dialogue: 0,0:02:25.60,0:02:29.54,Sub,,0,0,0,,moderne de la pub, inventée trente ans avant la télévision.
+Dialogue: 0,0:02:30.84,0:02:36.93,Sub,,0,0,0,,Des millions de coupons gratuits, des horloges murales, des verres gravés. Coca-Cola a
+Dialogue: 0,0:02:36.93,0:02:43.02,Sub,,0,0,0,,inventé le cadeau qui rend accro. Moi, le seul verre gravé que j'ai eu, c'était à bord
+Dialogue: 0,0:02:43.02,0:02:44.64,Sub,,0,0,0,,du cargo. Et il fuyait.
+Dialogue: 0,0:02:45.64,0:02:51.11,Sub,,0,0,0,,1915 : la bouteille contour. Le cahier des charges est absurde : il faut une bouteille
+Dialogue: 0,0:02:51.11,0:02:56.57,Sub,,0,0,0,,reconnaissable dans l'obscurité, cassée en morceaux, ou même au toucher. Des designers
+Dialogue: 0,0:02:56.57,0:03:02.17,Sub,,0,0,0,,sortent une forme de courge. Des milliards de gens la reconnaissent aujourd'hui les yeux
+Dialogue: 0,0:03:02.17,0:03:05.66,Sub,,0,0,0,,fermés. Littéralement l'objectif du cahier des charges.
+Dialogue: 0,0:03:06.96,0:03:12.64,Sub,,0,0,0,,Années trente : le Père Noël. Avant Coca-Cola, il est vert, bleu, beige ou gris, selon
+Dialogue: 0,0:03:12.64,0:03:18.13,Sub,,0,0,0,,les pays et les pubs. Coca-Cola le met en rouge et blanc, souriant, round, avec une
+Dialogue: 0,0:03:18.13,0:03:23.42,Sub,,0,0,0,,barbe blanche impeccable. Trente ans de campagnes plus tard, le monde entier est
+Dialogue: 0,0:03:23.42,0:03:29.16,Sub,,0,0,0,,persuadé que le Père Noël a toujours été rouge. Un soda vient de redessiner une légende
+Dialogue: 0,0:03:29.16,0:03:30.02,Sub,,0,0,0,,de mille ans.
+Dialogue: 0,0:03:31.32,0:03:38.09,Sub,,0,0,0,,Un soda qui a repeint le Père Noël. Moi, à la dérive, j'ai juste repeint mon radeau.
+Dialogue: 0,0:03:38.09,0:03:44.52,Sub,,0,0,0,,Deux fois. Enfin... j'ai versé l'eau de mer dessus. C'était pas du beau travail.
+Dialogue: 0,0:03:45.52,0:03:50.79,Sub,,0,0,0,,Seconde Guerre mondiale : le patron promet que chaque soldat américain aura son Coca
+Dialogue: 0,0:03:50.79,0:03:56.24,Sub,,0,0,0,,pour cinq cents, où qu'il soit dans le monde. Soixante-quatre usines suivent l'armée de
+Dialogue: 0,0:03:56.24,0:04:01.26,Sub,,0,0,0,,front en front. Les soldats reviennent accros, et le monde entier a découvert la
+Dialogue: 0,0:04:01.26,0:04:06.21,Sub,,0,0,0,,boisson. Plan marketing génial, déguisé en acte patriotique. Les deux, en fait.
+Dialogue: 0,0:04:07.51,0:04:12.36,Sub,,0,0,0,,1985 : New Coke. La marque décide de changer sa recette secrète après
+Dialogue: 0,0:04:12.36,0:04:18.47,Sub,,0,0,0,,quatre-vingt-dix-neuf ans. Quatre cent mille appels de colère, des lignes téléphoniques
+Dialogue: 0,0:04:18.47,0:04:23.53,Sub,,0,0,0,,dédiées, des manifestations, des clubs de défense de l'ancienne formule.
+Dialogue: 0,0:04:23.53,0:04:29.22,Sub,,0,0,0,,Soixante-dix-neuf jours plus tard, ils ramènent l'ancienne. Les ventes explosent.
+Dialogue: 0,0:04:29.22,0:04:35.40,Sub,,0,0,0,,Accident ou plan machiavélique ? Personne ne le saura jamais. Génial, dans les deux cas.
+Dialogue: 0,0:04:36.70,0:04:42.74,Sub,,0,0,0,,Changer la recette, créer la panique, ramener l'ancienne, regarder les ventes décoller.
+Dialogue: 0,0:04:42.74,0:04:48.50,Sub,,0,0,0,,Soit c'est la plus grosse bourde de la pub, soit le coup le plus fin de l'histoire.
+Dialogue: 0,0:04:48.50,0:04:51.62,Sub,,0,0,0,,Personne ne saura jamais. C'est ça, le génie.
+Dialogue: 0,0:04:52.62,0:04:58.21,Sub,,0,0,0,,La fameuse recette secrète : écrite sur un papier, enfermée dans un coffre d'une banque
+Dialogue: 0,0:04:58.21,0:05:03.55,Sub,,0,0,0,,d'Atlanta en 1925, puis déplacée en 2011 dans le musée de la marque, dans un coffre
+Dialogue: 0,0:05:03.55,0:05:08.82,Sub,,0,0,0,,géant que les visiteurs peuvent contempler. Un secret si secret qu'on l'expose. La
+Dialogue: 0,0:05:08.82,0:05:11.58,Sub,,0,0,0,,discrétion, eux, ils la mettent en vitrine.
+Dialogue: 0,0:05:12.88,0:05:18.30,Sub,,0,0,0,,Aujourd'hui : près de deux milliards de verres servis par jour, dans plus de deux cents
+Dialogue: 0,0:05:18.30,0:05:23.66,Sub,,0,0,0,,pays. Et un détail croustillant : la formule d'origine contenait des feuilles de coca.
+Dialogue: 0,0:05:23.66,0:05:29.08,Sub,,0,0,0,,Encore aujourd'hui, une seule entreprise au monde a le droit d'importer des feuilles de
+Dialogue: 0,0:05:29.08,0:05:33.88,Sub,,0,0,0,,coca décocaïnées pour aromatiser le Coca. Oui, ça existe. Non, c'est pas toi.
+Dialogue: 0,0:05:35.18,0:05:41.13,Sub,,0,0,0,,La leçon ? Coca-Cola ne vend pas une boisson. Il vend le bonheur en bouteille, la
+Dialogue: 0,0:05:41.13,0:05:47.24,Sub,,0,0,0,,nostalgie, les retrouvailles, la famille. Ça marche tellement bien que les gens ont
+Dialogue: 0,0:05:47.24,0:05:51.57,Sub,,0,0,0,,oublié le goût. Et franchement, entre nous, le goût... bof.
+Dialogue: 0,0:05:52.87,0:05:58.07,Sub,,0,0,0,,Récapitulons : un pharmacien morphinomane, un comptable qui écrivait joli, deux avocats
+Dialogue: 0,0:05:58.07,0:06:02.74,Sub,,0,0,0,,avec un dollar, un Père Noël repeint, une armée nourrie au soda, une bouteille
+Dialogue: 0,0:06:02.74,0:06:07.52,Sub,,0,0,0,,reconnaissable au toucher, et une bourde devenue coup de génie. Voilà comment on
+Dialogue: 0,0:06:07.52,0:06:09.31,Sub,,0,0,0,,fabrique une légende mondiale.
+Dialogue: 0,0:06:10.61,0:06:16.15,Sub,,0,0,0,,Une potion d'apothicaire devenue la marque la plus connue de la planète, servie deux
+Dialogue: 0,0:06:16.15,0:06:21.95,Sub,,0,0,0,,milliards de fois par jour. Si un jour tu mets la main sur la recette, fais-en ce que tu
+Dialogue: 0,0:06:21.95,0:06:27.29,Sub,,0,0,0,,veux. Mais ferme la porte derrière toi. Abonne-toi. Enfin... fais ce que tu veux.
