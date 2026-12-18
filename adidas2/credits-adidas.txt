@@ -1,0 +1,13 @@
+Crédits — « L'HISTOIRE D'ADIDAS — Deux frères, une rivière et 60 ans de guerre »
+
+Voix off : Microsoft Henri (fr-FR) via edge-tts (synthèse vocale)
+Scénario, images et montage : illustrations stickman originales dessinées en Python (Pillow),
+montage FFmpeg (imageio-ffmpeg), sous-titres ASS, ambiance sonore générée (numpy)
+Mini-vidéos animées : personnage-hôte stickman animé (Pillow, 25 fps)
+Musique/ambiance : brown noise généré procéduralement, aucun titre externe
+
+Faits : histoire des frères Adi et Rudolf Dassler, Herzogenaurach (1923-2024),
+Jesse Owens (JO 1936), Miracle de Berne (1954), Pelé (Mondial 1970),
+rachat Bernard Tapie (1990), collab Yeezy (2015-2022).
+
+Tagline : « Abonne-toi. Enfin… fais ce que tu veux. »
