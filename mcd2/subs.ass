@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,38,&H00151515,&H00151515,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,60,60,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.50,0:00:12.83,Sub,,0,0,0,,Deux frères perfectionnistes ont inventé le fast-food. Un vendeur de machines à
+Dialogue: 0,0:00:12.83,0:00:18.37,Sub,,0,0,0,,milkshake a compris que l'or, ce n'était pas les hamburgers. C'était le terrain en
+Dialogue: 0,0:00:18.37,0:00:24.18,Sub,,0,0,0,,dessous. Voici l'histoire de McDonald's. Attache ta ceinture, il y a de la trahison au
+Dialogue: 0,0:00:24.18,0:00:24.52,Sub,,0,0,0,,menu.
+Dialogue: 0,0:00:25.82,0:00:31.99,Sub,,0,0,0,,1940, San Bernardino, Californie. Dick et Mac McDonald tiennent un drive-in classique :
+Dialogue: 0,0:00:31.99,0:00:37.73,Sub,,0,0,0,,serveuses sur patins, vingt-cinq plats, du chaos, des vols. Alors ils font ce que
+Dialogue: 0,0:00:37.73,0:00:43.55,Sub,,0,0,0,,personne n'ose faire : ils ferment tout, coupent le menu à neuf items. Hamburgers,
+Dialogue: 0,0:00:43.55,0:00:49.58,Sub,,0,0,0,,frites, boissons. Et ils inventent le Speedee Service System : la cuisine devient une
+Dialogue: 0,0:00:49.58,0:00:52.84,Sub,,0,0,0,,chaîne de montage. Trente secondes par burger.
+Dialogue: 0,0:00:54.14,0:00:59.83,Sub,,0,0,0,,Pour y arriver, les frères refont le plan du restaurant sur un court de tennis, tracé à
+Dialogue: 0,0:00:59.83,0:01:05.46,Sub,,0,0,0,,la craie, et font répéter les cuisiniers jusqu'à ce que chaque mouvement soit parfait.
+Dialogue: 0,0:01:05.46,0:01:10.89,Sub,,0,0,0,,Chaque pas est compté. Chaque geste chronométré. Le fast-food moderne est né sur un
+Dialogue: 0,0:01:10.89,0:01:16.52,Sub,,0,0,0,,terrain de tennis. Ils sont heureux. Ils gagnent bien leur vie. Ils veulent juste leur
+Dialogue: 0,0:01:16.52,0:01:18.36,Sub,,0,0,0,,petit restaurant tranquille.
+Dialogue: 0,0:01:19.66,0:01:25.37,Sub,,0,0,0,,1954 : Ray Kroc, vendeur de machines à milkshake de cinquante-deux ans, reçoit une
+Dialogue: 0,0:01:25.37,0:01:31.37,Sub,,0,0,0,,commande bizarre. Huit machines pour un seul restaurant. Huit. Un restaurant normal en
+Dialogue: 0,0:01:31.37,0:01:37.22,Sub,,0,0,0,,utilise une. Il traverse les États-Unis pour voir ça de ses yeux, et en arrivant, il
+Dialogue: 0,0:01:37.22,0:01:42.94,Sub,,0,0,0,,comprend instantanément : ce n'est pas un restaurant. C'est une idée à multiplier.
+Dialogue: 0,0:01:44.24,0:01:49.98,Sub,,0,0,0,,Huit machines à milkshake pour un seul restaurant. Le vendeur a traversé l'Amérique pour
+Dialogue: 0,0:01:49.98,0:01:55.60,Sub,,0,0,0,,vérifier. Moi, si j'avais vu huit radeaux sur un seul palmier, j'aurais compris aussi.
+Dialogue: 0,0:01:55.60,0:01:57.76,Sub,,0,0,0,,Que le type comptait partir loin.
+Dialogue: 0,0:01:58.76,0:02:04.76,Sub,,0,0,0,,Kroc propose un partenariat : il développe la franchise, les frères gardent le contrôle.
+Dialogue: 0,0:02:04.76,0:02:10.69,Sub,,0,0,0,,Ils refusent depuis des années, traumatisés par des copistes qui avaient sali leur nom.
+Dialogue: 0,0:02:10.69,0:02:16.62,Sub,,0,0,0,,Mais Kroc insiste, promet, jure. Le contrat est signé. Il ouvre sa première franchise à
+Dialogue: 0,0:02:16.62,0:02:20.98,Sub,,0,0,0,,Des Plaines, dans l'Illinois. Puis il ne s'arrêtera plus jamais.
+Dialogue: 0,0:02:22.28,0:02:27.95,Sub,,0,0,0,,Le vrai génie de Kroc, ce n'est pas le burger. C'est le terrain. Il crée une société
+Dialogue: 0,0:02:27.95,0:02:33.35,Sub,,0,0,0,,immobilière : elle achète les terrains, puis les loue aux franchisés. Les frères
+Dialogue: 0,0:02:33.35,0:02:39.16,Sub,,0,0,0,,touchent un pourcentage des ventes. Kroc, lui, possède le sol. Et celui qui possède le
+Dialogue: 0,0:02:39.16,0:02:44.49,Sub,,0,0,0,,sol contrôle tout le monde. Aujourd'hui, McDonald's est avant tout... un empire
+Dialogue: 0,0:02:44.49,0:02:47.60,Sub,,0,0,0,,immobilier qui fait des hamburgers au passage.
+Dialogue: 0,0:02:48.90,0:02:55.17,Sub,,0,0,0,,L'empire McDonald's, c'est un empire immobilier avec des frites autour. Moi, à la
+Dialogue: 0,0:02:55.17,0:03:01.91,Sub,,0,0,0,,dérive, j'ai appris pareil : contrôle ta rade, contrôle ta survie. Enfin... ma rade, je
+Dialogue: 0,0:03:01.91,0:03:06.02,Sub,,0,0,0,,ne l'avais pas payée. Elle flottait. C'était déjà ça.
+Dialogue: 0,0:03:07.02,0:03:13.04,Sub,,0,0,0,,1961 : les frères acceptent de vendre leurs parts. Deux millions sept cent mille
+Dialogue: 0,0:03:13.04,0:03:19.66,Sub,,0,0,0,,dollars, environ un million net chacun. Mais Kroc leur avait promis, en serrant la main,
+Dialogue: 0,0:03:19.66,0:03:26.05,Sub,,0,0,0,,les royalties à vie. Promesse orale. Jamais écrite. Jamais payée. Une poignée de main
+Dialogue: 0,0:03:26.05,0:03:30.56,Sub,,0,0,0,,vaut ce qu'elle vaut. Des milliards par an, en l'occurrence.
+Dialogue: 0,0:03:31.86,0:03:37.83,Sub,,0,0,0,,Et Kroc n'en reste pas là. Il ouvre un McDonald's juste en face du restaurant original
+Dialogue: 0,0:03:37.83,0:03:43.65,Sub,,0,0,0,,des frères, pour les pousser à fermer. Les frères renomment leur enseigne The Big M.
+Dialogue: 0,0:03:43.65,0:03:49.27,Sub,,0,0,0,,Kroc agrandit sa grande arche dorée de son côté. La guerre des arches. Vexatoire,
+Dialogue: 0,0:03:49.27,0:03:53.78,Sub,,0,0,0,,gratuit, redoutablement efficace. Le restaurant des frères ferme.
+Dialogue: 0,0:03:55.08,0:04:00.54,Sub,,0,0,0,,Les frères meurent sans avoir vraiment vu ce que leur nom était devenu. Leur restaurant
+Dialogue: 0,0:04:00.54,0:04:05.49,Sub,,0,0,0,,d'origine est démoli en 1972. Aujourd'hui : environ quarante mille restaurants,
+Dialogue: 0,0:04:05.49,0:04:10.58,Sub,,0,0,0,,soixante-dix millions de clients par jour. Chaque jour, plus de gens mangent chez
+Dialogue: 0,0:04:10.58,0:04:15.85,Sub,,0,0,0,,McDonald's qu'il n'y a de Français. Le petit restaurant tranquille, ils ont eu l'air
+Dialogue: 0,0:04:15.85,0:04:16.10,Sub,,0,0,0,,con.
+Dialogue: 0,0:04:17.40,0:04:23.68,Sub,,0,0,0,,Quarante mille restaurants, soixante-dix millions de clients par jour. Tout est parti
+Dialogue: 0,0:04:23.68,0:04:30.18,Sub,,0,0,0,,d'un court de tennis tracé à la craie. Moi, mon plan de radeau était tracé à la boue. Ça
+Dialogue: 0,0:04:30.18,0:04:34.68,Sub,,0,0,0,,tient aussi, si tu serres bien. Enfin... ça a tenu. Une fois.
+Dialogue: 0,0:04:35.68,0:04:42.10,Sub,,0,0,0,,Les frites, pendant ce temps. La recette d'origine cuisait les frites dans un mélange...
+Dialogue: 0,0:04:42.10,0:04:47.93,Sub,,0,0,0,,de bœuf. C'est ça qui donnait ce goût inoubliable. Des procès plus tard, sous la
+Dialogue: 0,0:04:47.93,0:04:54.06,Sub,,0,0,0,,pression, la recette change. Le goût, lui, a déjà marqué des générations. La formule
+Dialogue: 0,0:04:54.06,0:04:58.50,Sub,,0,0,0,,exacte est aussi secrète que celle du Coca-Cola. Sincèrement.
+Dialogue: 0,0:04:59.80,0:05:06.11,Sub,,0,0,0,,1963 : Ronald McDonald, le clown, fait son apparition. D'abord légèrement flippant, il
+Dialogue: 0,0:05:06.11,0:05:12.57,Sub,,0,0,0,,devient pendant des décennies le personnage le plus reconnaissable de la planète, devant
+Dialogue: 0,0:05:12.57,0:05:19.03,Sub,,0,0,0,,le Père Noël, dit la légende. Aujourd'hui, les clowns font moins recette. Ronald se fait
+Dialogue: 0,0:05:19.03,0:05:20.35,Sub,,0,0,0,,discret. Sagement.
+Dialogue: 0,0:05:21.65,0:05:28.34,Sub,,0,0,0,,La leçon, c'est : mets tout par écrit. La poignée de main de Kroc valait des milliards
+Dialogue: 0,0:05:28.34,0:05:34.87,Sub,,0,0,0,,par an. La mienne, avec le marchand de sardines, valait trois sardines. Il a tenu sa
+Dialogue: 0,0:05:34.87,0:05:36.89,Sub,,0,0,0,,parole, en plus. Respects.
+Dialogue: 0,0:05:37.89,0:05:43.01,Sub,,0,0,0,,Aujourd'hui, la marque est devenue un instrument économique. L'indice Big Mac compare
+Dialogue: 0,0:05:43.01,0:05:48.14,Sub,,0,0,0,,les monnaies du monde entier en regardant le prix du burger. Un hamburger comme outil
+Dialogue: 0,0:05:48.14,0:05:53.45,Sub,,0,0,0,,financier international. Et la grande arche dorée est plus reconnaissable que la plupart
+Dialogue: 0,0:05:53.45,0:05:54.23,Sub,,0,0,0,,des drapeaux.
+Dialogue: 0,0:05:55.53,0:06:03.03,Sub,,0,0,0,,La leçon ? Les frères ont inventé le fast-food. Kroc a inventé l'empire. Créer, c'est un
+Dialogue: 0,0:06:03.03,0:06:10.19,Sub,,0,0,0,,talent. Voir ce que ça vaut multiplié par mille, c'en est un autre. Et surtout : les
+Dialogue: 0,0:06:10.19,0:06:15.21,Sub,,0,0,0,,royalties à vie, mettez-les par écrit. Toujours. Par écrit.
+Dialogue: 0,0:06:16.51,0:06:21.81,Sub,,0,0,0,,Récapitulons : deux frères perfectionnistes, un court de tennis tracé à la craie, un
+Dialogue: 0,0:06:21.81,0:06:26.98,Sub,,0,0,0,,vendeur de milkshakes de cinquante-deux ans, un terrain acheté cash, des royalties
+Dialogue: 0,0:06:26.98,0:06:32.53,Sub,,0,0,0,,promises et jamais payées, et une arche dorée devenue drapeau. Abonne-toi. Enfin... fais
+Dialogue: 0,0:06:32.53,0:06:33.48,Sub,,0,0,0,,ce que tu veux.
