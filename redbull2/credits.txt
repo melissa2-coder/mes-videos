@@ -1,0 +1,17 @@
+L'HISTOIRE DE RED BULL — Des ailes dans une canette
+
+Voix de narration : fr-FR-HenriNeural (Microsoft Edge TTS)
+Images : illustrations stickman originales dessinées en PIL (Python), style « doodle »
+animé fait main — aucune image sous copyright utilisée
+Montage : FFmpeg (zoompan, sous-titres, mixage ambience)
+
+Sources d'information (histoire de Red Bull, 1976-2024) :
+- Krating Daeng, Chaleo Yoovidhya, Thaïlande, 1976
+- Dietrich Mateschitz, co-fondation 1984, lancement Red Bull Autriche, 1987
+- Red Bull Stratos, Felix Baumgartner, 14 octobre 2012
+- Red Bull Racing (ex-Jaguar Racing, rachetée en 2004), titres 2010-2013, 2021-2024
+
+Miniature : illustration stickman originale
+
+Vidéo créée pour YouTube — usage libre.
+Abonne-toi. Enfin… fais ce que tu veux.
