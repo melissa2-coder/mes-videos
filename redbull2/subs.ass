@@ -1,0 +1,101 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,38,&H00151515,&H00151515,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,1,2,60,60,38,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.50,0:00:11.87,Sub,,0,0,0,,Une boisson inventée pour les chauffeurs de camion thaïlandais, achetée par un
+Dialogue: 0,0:00:11.87,0:00:16.69,Sub,,0,0,0,,Autrichien fatigué du décalage horaire, devenue un empire de dix milliards de dollars,
+Dialogue: 0,0:00:16.69,0:00:21.62,Sub,,0,0,0,,avec une écurie de Formule 1 et un type qui a sauté de l'espace. Voici l'histoire de Red
+Dialogue: 0,0:00:21.62,0:00:23.08,Sub,,0,0,0,,Bull. Attache ta ceinture.
+Dialogue: 0,0:00:24.38,0:00:31.06,Sub,,0,0,0,,1976, Thaïlande. Chaleo Yoovidhya, fils d'immigrés chinois pauvres, patron d'une petite
+Dialogue: 0,0:00:31.06,0:00:37.60,Sub,,0,0,0,,pharmacie, lance le Krating Daeng. La traduction ? Taureau rouge. Une boisson sucrée,
+Dialogue: 0,0:00:37.60,0:00:44.29,Sub,,0,0,0,,caféinée, pleine de taurine, vendue en petites bouteilles. Sa cible : les chauffeurs de
+Dialogue: 0,0:00:44.29,0:00:50.67,Sub,,0,0,0,,camions, les ouvriers, les motos-taxis. Tous ceux qui doivent rester éveillés seize
+Dialogue: 0,0:00:50.67,0:00:56.58,Sub,,0,0,0,,heures par jour. Ça marche très bien. En Thaïlande seulement. Pour l'instant.
+Dialogue: 0,0:00:57.88,0:01:03.84,Sub,,0,0,0,,1982, Allemagne. Dietrich Mateschitz, cadre dans le marketing d'une entreprise de
+Dialogue: 0,0:01:03.84,0:01:10.32,Sub,,0,0,0,,dentifrice, fait un déplacement en Asie. Le décalage horaire le tue. Un taxi lui propose
+Dialogue: 0,0:01:10.32,0:01:16.58,Sub,,0,0,0,,un verre de Krating Daeng. Son jet lag disparaît. Mateschitz n'est pas un génie de la
+Dialogue: 0,0:01:16.58,0:01:23.05,Sub,,0,0,0,,chimie. C'est un génie du marketing. Et là, il sent tout de suite la phrase marketing du
+Dialogue: 0,0:01:23.05,0:01:27.84,Sub,,0,0,0,,siècle : ce produit ne soigne pas la fatigue. Il donne des ailes.
+Dialogue: 0,0:01:29.14,0:01:34.50,Sub,,0,0,0,,1984 : Mateschitz s'associe avec Chaleo. Deal à cinquante et quarante-neuf :
+Dialogue: 0,0:01:34.50,0:01:40.57,Sub,,0,0,0,,quarante-neuf pour lui, quarante-neuf pour Chaleo, et les deux pour cent restants pour
+Dialogue: 0,0:01:40.57,0:01:46.78,Sub,,0,0,0,,le fils de Chaleo. Un accord parfait, qui tient encore aujourd'hui. Trois ans de mise au
+Dialogue: 0,0:01:46.78,0:01:52.92,Sub,,0,0,0,,point, une version pétillante adaptée aux goûts occidentaux, une canette fine et haute,
+Dialogue: 0,0:01:52.92,0:01:58.85,Sub,,0,0,0,,et un nom internationalisé : Red Bull. En 1987, la boisson débarque en Autriche. Les
+Dialogue: 0,0:01:58.85,0:02:04.50,Sub,,0,0,0,,premiers tests consommateurs sont un désastre total. Le goût dérange, la couleur
+Dialogue: 0,0:02:04.50,0:02:10.28,Sub,,0,0,0,,dérange, l'idée dérange. Mateschitz s'en fiche. Il ne vend pas un goût. Il vend un
+Dialogue: 0,0:02:10.28,0:02:10.85,Sub,,0,0,0,,concept.
+Dialogue: 0,0:02:12.15,0:02:17.70,Sub,,0,0,0,,Des étudiants payés pour offrir des canettes gratuites devant les facs, un produit trois
+Dialogue: 0,0:02:17.70,0:02:23.19,Sub,,0,0,0,,fois plus cher exprès. Red Bull a fabriqué la rareté à la main. Moi, sur mon radeau, la
+Dialogue: 0,0:02:23.19,0:02:26.47,Sub,,0,0,0,,seule chose en édition limitée, c'était l'eau douce.
+Dialogue: 0,0:02:27.47,0:02:33.46,Sub,,0,0,0,,Et le concept, c'est le marketing. Zéro publicité classique au début. Pas de spots TV,
+Dialogue: 0,0:02:33.46,0:02:39.30,Sub,,0,0,0,,pas d'affiches. À la place : des étudiants ambassadeurs qui distribuent des canettes
+Dialogue: 0,0:02:39.30,0:02:44.74,Sub,,0,0,0,,gratuites devant les universités, les boîtes de nuit, les salles de sport, les
+Dialogue: 0,0:02:44.74,0:02:50.79,Sub,,0,0,0,,événements. Le produit est trois fois plus cher que les sodas, et c'est exprès. Le prix
+Dialogue: 0,0:02:50.79,0:02:56.36,Sub,,0,0,0,,élevé, c'est le message. Red Bull, c'est pas une boisson. C'est un style de vie.
+Dialogue: 0,0:02:57.66,0:03:03.53,Sub,,0,0,0,,Puis Red Bull invente sa propre télévision : le sport extrême. Cliff diving depuis des
+Dialogue: 0,0:03:03.53,0:03:09.47,Sub,,0,0,0,,falaises de vingt-sept mètres. Courses d'avions entre les gratte-ciel. Vélo, ski, surf,
+Dialogue: 0,0:03:09.47,0:03:15.27,Sub,,0,0,0,,wingsuit. Chaque événement porte le nom de la marque, chaque vidéo est filmée par Red
+Dialogue: 0,0:03:15.27,0:03:21.27,Sub,,0,0,0,,Bull elle-même. La marque produit son propre contenu, ses propres champions, ses propres
+Dialogue: 0,0:03:21.27,0:03:27.28,Sub,,0,0,0,,exploits. Les chaînes TV diffusent gratuitement. Les gens croient regarder du sport. Ils
+Dialogue: 0,0:03:27.28,0:03:29.39,Sub,,0,0,0,,regardent une pub de vingt ans.
+Dialogue: 0,0:03:30.69,0:03:37.17,Sub,,0,0,0,,Et alors, le coup d'État du quatorze octobre deux mille douze : Red Bull Stratos. Felix
+Dialogue: 0,0:03:37.17,0:03:43.28,Sub,,0,0,0,,Baumgartner, parachutiste autrichien, monte dans une capsule accrochée à un ballon
+Dialogue: 0,0:03:43.28,0:03:49.84,Sub,,0,0,0,,d'hélium. Destination : la stratosphère. Trente-neuf mille mètres d'altitude. Le bord de
+Dialogue: 0,0:03:49.84,0:03:55.87,Sub,,0,0,0,,l'espace. Il saute. En chute libre, il dépasse le mur du son, à son propre corps.
+Dialogue: 0,0:03:55.87,0:04:01.90,Sub,,0,0,0,,Premier humain de l'histoire à y arriver sans machine. Huit millions de personnes
+Dialogue: 0,0:04:01.90,0:04:07.94,Sub,,0,0,0,,suivent le saut en direct sur YouTube. Le plus gros événement diffusé en ligne de
+Dialogue: 0,0:04:07.94,0:04:14.49,Sub,,0,0,0,,l'époque. Prix de la campagne pour Red Bull ? Un secret bien gardé. Effet ? Inestimable.
+Dialogue: 0,0:04:15.79,0:04:21.56,Sub,,0,0,0,,Trente-neuf kilomètres d'altitude, un homme qui casse le mur du son avec son corps, huit
+Dialogue: 0,0:04:21.56,0:04:27.20,Sub,,0,0,0,,millions de spectateurs en direct. Red Bull n'a pas acheté un espace publicitaire. Red
+Dialogue: 0,0:04:27.20,0:04:32.11,Sub,,0,0,0,,Bull est devenue le programme. Enfin... c'est moi qui suis tombé, mais bon.
+Dialogue: 0,0:04:33.11,0:04:38.58,Sub,,0,0,0,,2004 : Red Bull achète l'écurie de Formule 1 Jaguar. Le prix de vente ? Un dollar
+Dialogue: 0,0:04:38.58,0:04:44.39,Sub,,0,0,0,,symbolique. Un dollar. Ford cherchait juste quelqu'un pour reprendre les salaires. Red
+Dialogue: 0,0:04:44.39,0:04:50.19,Sub,,0,0,0,,Bull rebaptise l'écurie Red Bull Racing, et construit une équipe qui va tout écraser :
+Dialogue: 0,0:04:50.19,0:04:55.46,Sub,,0,0,0,,quatre titres de champion du monde consécutifs avec Sebastian Vettel, puis une
+Dialogue: 0,0:04:55.46,0:05:01.06,Sub,,0,0,0,,domination totale avec Max Verstappen. À côté, la marque rachète aussi des clubs de
+Dialogue: 0,0:05:01.06,0:05:06.19,Sub,,0,0,0,,football, à Leipzig et à Salzbourg, et crée ses académies de jeunes joueurs.
+Dialogue: 0,0:05:06.19,0:05:11.32,Sub,,0,0,0,,L'entreprise ne sponsorise plus le sport. L'entreprise est devenue le sport.
+Dialogue: 0,0:05:12.62,0:05:17.55,Sub,,0,0,0,,Récapitulons le business model : une canette de deux cents cinquante millilitres, plus
+Dialogue: 0,0:05:17.55,0:05:22.53,Sub,,0,0,0,,chère que toutes ses concurrentes, positionnée dans les boîtes de nuit et les salles de
+Dialogue: 0,0:05:22.53,0:05:27.34,Sub,,0,0,0,,sport, pas dans les rayons classiques. Un marketing qui ne parle jamais du goût. Des
+Dialogue: 0,0:05:27.34,0:05:32.04,Sub,,0,0,0,,millions de jeunes testeurs payés en produits. Plus de douze milliards de canettes
+Dialogue: 0,0:05:32.04,0:05:37.02,Sub,,0,0,0,,vendues par an aujourd'hui. La boisson au goût le plus critiqué du monde, devenue l'une
+Dialogue: 0,0:05:37.02,0:05:42.01,Sub,,0,0,0,,des marques les plus puissantes de la planète. Personne n'achète Red Bull pour le goût.
+Dialogue: 0,0:05:42.01,0:05:44.76,Sub,,0,0,0,,Tout le monde le sait. Tout le monde s'en moque.
+Dialogue: 0,0:05:46.06,0:05:52.48,Sub,,0,0,0,,Interdite en France pendant douze ans. Résultat : quand elle arrive enfin, tout le monde
+Dialogue: 0,0:05:52.48,0:05:58.55,Sub,,0,0,0,,en veut. La rareté, encore et toujours. Moi, ce qu'on m'interdisait sur mon radeau,
+Dialogue: 0,0:05:58.55,0:06:04.54,Sub,,0,0,0,,c'était de fermer les yeux. Enfin... sauf pour dormir. Ce qui était tout le temps.
+Dialogue: 0,0:06:05.54,0:06:11.12,Sub,,0,0,0,,Tout n'a pas été facile. La France interdit la vente de Red Bull pendant douze ans,
+Dialogue: 0,0:06:11.12,0:06:16.96,Sub,,0,0,0,,jusqu'en 2008, à cause de sa taurine. Le Danemark, la Norvège et l'Uruguay font pareil.
+Dialogue: 0,0:06:16.96,0:06:22.81,Sub,,0,0,0,,Les critiques pleuvent sur la caféine, sur les mélanges avec l'alcool, sur les clubs de
+Dialogue: 0,0:06:22.81,0:06:28.59,Sub,,0,0,0,,nuit. Chaque interdiction devient une publicité gratuite. Chaque polémique renforce le
+Dialogue: 0,0:06:28.59,0:06:34.37,Sub,,0,0,0,,mythe. Interdit, donc désirable. Le meilleur marketing du monde, c'est encore le vôtre
+Dialogue: 0,0:06:34.37,0:06:36.59,Sub,,0,0,0,,quand c'est un autre qui le paie.
+Dialogue: 0,0:06:37.89,0:06:42.95,Sub,,0,0,0,,2022 : Dietrich Mateschitz meurt, à soixante-dix-huit ans, sans jamais avoir vendu sa
+Dialogue: 0,0:06:42.95,0:06:48.07,Sub,,0,0,0,,part. L'entreprise reste aux mains des deux familles fondatrices, toujours détentrices
+Dialogue: 0,0:06:48.07,0:06:53.19,Sub,,0,0,0,,de cinquante pour cent chacune, avec le fils de Chaleo aux commandes du marketing. Dix
+Dialogue: 0,0:06:53.19,0:06:58.31,Sub,,0,0,0,,milliards de dollars de chiffre d'affaires, plus de treize mille employés, des équipes
+Dialogue: 0,0:06:58.31,0:07:03.48,Sub,,0,0,0,,de F1, de foot, des médias, des événements sportifs dans le monde entier. Le tout parti
+Dialogue: 0,0:07:03.48,0:07:05.80,Sub,,0,0,0,,d'un tonique pour chauffeurs de camion.
+Dialogue: 0,0:07:07.10,0:07:13.24,Sub,,0,0,0,,La leçon ? Red Bull ne vend pas une boisson énergisante. Elle vend l'audace, la vitesse,
+Dialogue: 0,0:07:13.24,0:07:19.17,Sub,,0,0,0,,l'extrême, la jeunesse éternelle. La canette n'est qu'un ticket d'entrée. Le produit,
+Dialogue: 0,0:07:19.17,0:07:25.17,Sub,,0,0,0,,c'est le rêve. Et ça marche tellement bien que des gens paient trois fois le prix d'un
+Dialogue: 0,0:07:25.17,0:07:29.64,Sub,,0,0,0,,soda pour se sentir un peu plus libres. Chaque semaine, en plus.
+Dialogue: 0,0:07:30.94,0:07:37.30,Sub,,0,0,0,,Le produit, c'est pas la canette. Le produit, c'est le rêve. Et ça marche tellement bien
+Dialogue: 0,0:07:37.30,0:07:43.59,Sub,,0,0,0,,que les gens paient trois fois le prix pour se sentir libres. Comme le gars qui a sauté
+Dialogue: 0,0:07:43.59,0:07:48.50,Sub,,0,0,0,,de l'espace. Sauf que lui, il avait un parachute. Enfin... j'espère.
+Dialogue: 0,0:07:49.50,0:07:54.56,Sub,,0,0,0,,Récapitulons : un tonique pour camionneurs thaïlandais, un Autrichien au jet lag, un
+Dialogue: 0,0:07:54.56,0:07:59.44,Sub,,0,0,0,,deal à quarante-neuf quarante-neuf, des étudiants ambassadeurs, un saut depuis la
+Dialogue: 0,0:07:59.44,0:08:04.69,Sub,,0,0,0,,stratosphère, une écurie de Formule 1 achetée un dollar, et douze milliards de canettes
+Dialogue: 0,0:08:04.69,0:08:08.96,Sub,,0,0,0,,par an. Voilà comment on fabrique une légende mondiale. Avec des ailes.
+Dialogue: 0,0:08:10.26,0:08:16.29,Sub,,0,0,0,,Une boisson de camionneurs devenue un empire de dix milliards, avec une écurie de F1 et
+Dialogue: 0,0:08:16.29,0:08:22.38,Sub,,0,0,0,,un homme qui a sauté du bord de l'espace. Si un jour on te propose de donner des ailes à
+Dialogue: 0,0:08:22.38,0:08:27.78,Sub,,0,0,0,,un produit, réfléchis bien. Mais d'abord, saute. Enfin... fais ce que tu veux.
+Dialogue: 0,0:08:27.78,0:08:30.62,Sub,,0,0,0,,Abonne-toi. Enfin... fais ce que tu veux.
